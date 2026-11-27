@@ -1,0 +1,1388 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kamil Benmadi : Portfolio Ingénierie Robotique & IA</title>
+  <meta name="description" content="Portfolio d'ingénierie de Kamil Benmadi : Élève-ingénieur en Robotique & IA à SIGMA Clermont (IMR). Loco-manipulation mobile sous ROS 2, capteurs tactiles 3D, MoveIt 2, Nav2, Deep Reinforcement Learning. Recherche PFE 6 mois (Mars 2027).">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kamil Benmadi : Robotique Autonome &amp; IA">
+  <meta property="og:description" content="Loco-manipulation mobile ROS 2, contrôle temps réel CiA 402, Deep RL et capteurs tactiles. Disponible pour un PFE de 6 mois dès mars 2027.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Kamil Benmadi : Robotique Autonome &amp; IA">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+  <meta name="theme-color" content="#060913">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Local Tailwind Engine -->
+  <script src="assets/tailwind.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            sky: {
+              400: '#38bdf8',
+              500: '#0ea5e9',
+            },
+            blue: {
+              600: '#2563eb',
+              700: '#1d4ed8',
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+            },
+            emerald: {
+              400: '#34d399',
+              500: '#10b981',
+            },
+            cyan: {
+              400: '#38bdf8',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Space Grotesk', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#060913] text-slate-100 font-sans selection:bg-sky-500/30 selection:text-sky-200 antialiased">
+  <!-- Top Engineering HUD & Portfolio Dual-Version Switcher -->
+  <aside aria-label="Version Switcher" class="sticky top-0 z-50 bg-[#060913]/95 backdrop-blur-md border-b border-sky-500/25 px-3 sm:px-4 py-2 text-xs font-mono shadow-xl">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+      <!-- Left: Telemetry status -->
+      <div class="hidden sm:flex items-center gap-3 text-slate-300">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-sky-950/80 border border-sky-500/40 text-sky-300 text-[11px] font-semibold tracking-wide">
+          <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+          <span>SYS_TELEMETRY // NOMINAL</span>
+        </span>
+        <span class="hidden md:inline text-slate-400 text-[11px]">
+          SIGMA CLERMONT • IMR // CiTIUS R&D LAB (CANopen CiA 402 • DRL PPO)
+        </span>
+      </div>
+
+      <!-- Center: High-Impact Dual-Version Switcher -->
+      <div class="flex items-center bg-[#0d1527] p-1 rounded-xl border border-sky-500/30 shadow-inner">
+        <a href="index.html" class="px-3.5 py-1.5 rounded-lg bg-sky-600 text-white font-semibold flex items-center gap-2 shadow-md transition-all text-xs" title="Version 1: Démonstrations R&D & Ingénierie Robotique">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          <span>V1 • R&D Robotique</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+        </a>
+        <a href="academic.html" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 flex items-center gap-2 transition-all text-xs" title="Version 2: Academic & Research CV (Hugo Blox Theme)">
+          <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          <span>V2 • Academic CV</span>
+        </a>
+      </div>
+
+      <!-- Right: Target & Language Switcher -->
+      <div class="flex items-center gap-2">
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-[11px] text-amber-300 bg-amber-950/70 border border-amber-500/40 px-2.5 py-0.5 rounded-md font-mono">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span>PFE 6 mois (Mars 2027)</span>
+        </span>
+        <button type="button" id="lang-btn-hud" class="lang-switcher-btn px-2.5 py-1 text-xs font-mono rounded-lg border border-white/20 bg-white/5 text-slate-200 hover:border-sky-400 hover:bg-sky-500/10 transition-all cursor-pointer" aria-label="Toggle language">
+          <span class="lang-text font-bold">EN</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+
+  <!-- Background decorative grid / ambient lighting -->
+  <div class="fixed inset-0 pointer-events-none z-0">
+    <div class="absolute top-0 left-1/4 w-[500px] h-[500px] bg-sky-500/[0.04] rounded-full blur-3xl"></div>
+    <div class="absolute bottom-1/4 right-10 w-[600px] h-[600px] bg-blue-600/[0.04] rounded-full blur-3xl"></div>
+    <div class="absolute inset-0 bg-[linear-gradient(to_right,#ffffff05_1px,transparent_1px),linear-gradient(to_bottom,#ffffff05_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_0%,#000_70%,transparent_100%)]"></div>
+  </div>
+
+  <!-- Mobile Top Nav -->
+  <header class="lg:hidden relative z-30 bg-[#070b14]/90 backdrop-blur-md border-b border-sky-500/15 px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <img src="assets/kamil.webp" loading="eager" decoding="async" alt="Kamil Benmadi" class="w-9 h-9 rounded-full object-cover border border-sky-500/40">
+      <div>
+        <div class="font-display font-bold text-sm text-white">Kamil Benmadi</div>
+        <div class="text-[11px] text-sky-400 font-mono flex items-center gap-1.5">
+          <span class="inline-block w-1.5 h-1.5 rounded-full bg-sky-400 animate-pulse"></span>
+          <span data-i18n="status_available">Dispo PFE Mars 2027</span>
+        </div>
+      </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <!-- Language Switcher Mobile -->
+      <button type="button" id="lang-btn-mobile" class="lang-switcher-btn px-2.5 py-1 text-xs font-mono rounded-lg border border-white/15 bg-white/5 hover:border-sky-400/50 hover:bg-sky-500/10 text-gray-300 transition-all" aria-label="Changer de langue">
+        <span class="lang-text font-bold">EN</span>
+      </button>
+      <!-- Mobile Contact Anchor -->
+      <a href="#contact" class="px-3 py-1 text-xs font-medium rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-mono font-semibold shadow-md shadow-sky-500/20 transition-colors">
+        Contact
+      </a>
+    </div>
+  </header>
+
+  <!-- Main Layout Wrapper -->
+  <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+
+      <!-- LEFT COLUMN: Sticky Identity Sidebar -->
+      <aside class="lg:col-span-4 xl:col-span-4">
+        <div class="lg:sticky lg:top-20 flex flex-col gap-6">
+
+          <!-- Identity Card -->
+          <div class="identity-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-7 shadow-2xl relative overflow-hidden backdrop-blur-xl">
+            <!-- Subtle edge highlight -->
+            <div class="absolute -top-24 -right-24 w-48 h-48 bg-sky-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+            <!-- Profile Picture & Status Badge -->
+            <div class="relative mb-6">
+              <div class="relative w-36 h-36 sm:w-40 sm:h-40 mx-auto rounded-2xl overflow-hidden border-2 border-sky-500/15 shadow-xl group">
+                <img src="assets/kamil.webp" loading="eager" decoding="async" alt="Kamil Benmadi" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-60"></div>
+              </div>
+              <div class="mt-4 flex items-center justify-center">
+                <span class="status-pill inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-amber-950/70 text-amber-300 border border-sky-500/30 shadow-[0_0_12px_rgba(40,233,140,0.15)]">
+                  <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                  <span data-i18n="badge_availability">Disponible pour PFE (Mars 2027)</span>
+                </span>
+              </div>
+            </div>
+
+            <!-- Name, Title & Institution -->
+            <div class="text-center mb-6">
+              <h1 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight">Kamil Benmadi</h1>
+              <p class="text-sky-400 font-mono text-xs sm:text-sm mt-1.5 font-medium" data-i18n="identity_role">
+                Élève-Ingénieur en Robotique & IA
+              </p>
+              <p class="text-gray-400 text-xs mt-1" data-i18n="identity_school">
+                SIGMA Clermont • Filière anglophone IMR
+              </p>
+              <div class="flex items-center justify-center gap-1.5 text-gray-500 text-xs mt-2 font-mono">
+                <svg class="w-3.5 h-3.5 text-gray-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+                <span data-i18n="identity_location">Paris / Clermont-Ferrand • Mobilité Int.</span>
+              </div>
+            </div>
+
+            <!-- Social / Quick Contact Links -->
+            <div class="flex items-center justify-center gap-3 py-4 border-y border-sky-500/15 mb-6">
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/in/kamilb-/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn" title="LinkedIn">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+              <!-- GitHub -->
+              <a href="https://github.com/1000K-sudo" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub" title="GitHub">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              </a>
+              <!-- Email -->
+              <a href="mailto:kamil.benmadi@sigma-clermont.fr" class="social-icon-btn" aria-label="Email" title="kamil.benmadi@sigma-clermont.fr">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              </a>
+            </div>
+
+            <!-- CV Download Buttons -->
+            <div class="space-y-2.5">
+              <a href="assets/cv/CV_Kamil_FR_LinkedIn.pdf" download="CV_Kamil_Benmadi_FR_PFE.pdf" class="cv-download-btn group" title="Télécharger le CV Français">
+                <div class="flex items-center gap-3">
+                  <div class="cv-icon-box text-sky-400 group-hover:scale-110 transition-transform">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                  </div>
+                  <div class="text-left">
+                    <div class="text-xs font-display font-semibold text-white group-hover:text-sky-300 transition-colors" data-i18n="cv_fr_title">CV Français (PFE Recherche)</div>
+                    <div class="text-[10px] text-gray-400 font-mono" data-i18n="cv_fr_sub">PDF • Spécialisé Robotique & IA</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-500 group-hover:text-sky-400 group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </a>
+
+              <a href="assets/cv/CV_Kamil_EN_LinkedIn.pdf" download="CV_Kamil_Benmadi_EN_PFE.pdf" class="cv-download-btn group" title="Download English Resume">
+                <div class="flex items-center gap-3">
+                  <div class="cv-icon-box text-cyan-400 group-hover:scale-110 transition-transform">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                  </div>
+                  <div class="text-left">
+                    <div class="text-xs font-display font-semibold text-white group-hover:text-cyan-300 transition-colors" data-i18n="cv_en_title">English Resume (R&D Intern)</div>
+                    <div class="text-[10px] text-gray-400 font-mono" data-i18n="cv_en_sub">PDF • Focused on Robotics & RL</div>
+                  </div>
+                </div>
+                <svg class="w-4 h-4 text-gray-500 group-hover:text-cyan-400 group-hover:translate-x-0.5 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <!-- Language Switcher & Controls -->
+            <div class="mt-4 pt-3 border-t border-sky-500/15 flex items-center justify-between">
+              <span class="text-[11px] font-mono text-gray-500" data-i18n="sidebar_language_label">Langue du portfolio</span>
+              <button type="button" id="lang-btn-desktop" class="lang-switcher-btn inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-white/15 bg-white/5 hover:border-sky-500/50 hover:bg-sky-500/10 text-xs font-mono text-white transition-all cursor-pointer">
+                <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+                <span class="lang-text font-bold">Passer en EN</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Quick Navigation Pill List (Clean, Unnumbered) -->
+          <nav class="hidden lg:flex flex-col gap-1.5 bg-[#0a0f1d]/80 border border-sky-500/15 rounded-2xl p-3 backdrop-blur-xl">
+            <a href="#about" class="nav-pill active flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_about">Présentation</span>
+            </a>
+            <a href="#projects" class="nav-pill flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_projects">Projets R&D</span>
+            </a>
+            <a href="#experiences" class="nav-pill flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_experiences">Expériences</span>
+            </a>
+            <a href="#stack" class="nav-pill flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_stack">Compétences</span>
+            </a>
+            <a href="#education" class="nav-pill flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_education">Formation</span>
+            </a>
+            <a href="#contact" class="nav-pill flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-mono text-gray-400 hover:text-white hover:bg-white/5 transition-all">
+              <span class="w-1.5 h-1.5 rounded-full bg-sky-400 opacity-0 transition-opacity"></span>
+              <span data-i18n="nav_contact">Contact</span>
+            </a>
+          </nav>
+
+        </div>
+      </aside>
+
+      <!-- RIGHT COLUMN: Fluid Scrollable Content Feed -->
+      <main class="lg:col-span-8 xl:col-span-8 space-y-16 lg:space-y-24">
+
+        <!-- SECTION 1: ABOUT / GREETING -->
+        <section id="about" class="scroll-mt-20 space-y-8">
+          <!-- Header Greeting -->
+          <div class="space-y-4">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-mono bg-white/5 border border-sky-500/15 text-gray-300">
+              <span data-i18n="greeting_badge">SYS_ID // AUTONOMOUS ROBOTICS & EMBODIED AI</span>
+            </div>
+            
+            <h2 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-white tracking-tight leading-[1.15]">
+              <span data-i18n="hero_title_prefix">Je suis Kamil Benmadi,</span><br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-blue-400 to-indigo-300" data-i18n="hero_title_highlight">
+                Ingénieur en Robotique Autonome & IA.
+              </span>
+            </h2>
+
+            <p class="text-gray-300 text-base sm:text-lg leading-relaxed max-w-3xl" data-i18n="hero_description">
+              Élève-ingénieur en robotique à <strong>SIGMA Clermont</strong> (filière anglophone <em>IMR</em>). Conception et déploiement d'architectures de <strong>loco-manipulation mobile</strong>, contrôle temps réel <strong>CANopen CiA 402</strong>, perception 3D et <strong>Deep RL</strong> sur robots physiques et en simulation.
+            </p>
+          </div>
+
+          <!-- Key Metrics Grid -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
+            <div class="metric-card bg-[#0a0f1d] border border-sky-500/15 rounded-xl p-4 text-center">
+              <div class="text-2xl sm:text-3xl font-display font-bold text-sky-400">95%+</div>
+              <div class="text-[11px] font-mono text-gray-400 mt-1" data-i18n="stat_rl">Succès RL PPO</div>
+            </div>
+            <div class="metric-card bg-[#0a0f1d] border border-sky-500/15 rounded-xl p-4 text-center">
+              <div class="text-2xl sm:text-3xl font-display font-bold text-cyan-400">0.88</div>
+              <div class="text-[11px] font-mono text-gray-400 mt-1" data-i18n="stat_dice">Dice Score U-Net</div>
+            </div>
+            <div class="metric-card bg-[#0a0f1d] border border-sky-500/15 rounded-xl p-4 text-center">
+              <div class="text-2xl sm:text-3xl font-display font-bold text-sky-400">20 DoF</div>
+              <div class="text-[11px] font-mono text-gray-400 mt-1" data-i18n="stat_dof">Main Dextre Tesollo</div>
+            </div>
+            <div class="metric-card bg-[#0a0f1d] border border-sky-500/15 rounded-xl p-4 text-center">
+              <div class="text-2xl sm:text-3xl font-display font-bold text-cyan-400">50 Hz</div>
+              <div class="text-[11px] font-mono text-gray-400 mt-1" data-i18n="stat_fsm">Boucle CiA 402</div>
+            </div>
+          </div>
+        </section>
+
+
+        <!-- SECTION 2: FEATURED R&D PROJECTS -->
+        <section id="projects" class="scroll-mt-20 space-y-10">
+          <div class="flex items-center justify-between pb-4 border-b border-sky-500/15">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" data-i18n="projects_title">Projets R&D & Démonstrateurs</h3>
+            </div>
+            <span class="text-xs font-mono text-gray-500 hidden sm:block" data-i18n="projects_verified">4 projets vérifiés • Médias réels</span>
+          </div>
+
+          <!-- Recruiter Track : project filters -->
+          <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filtres projets">
+            <button type="button" class="proj-filter active" data-filter="all" aria-pressed="true"><span data-i18n="filter_all">Tous</span> <span class="proj-count">4</span></button>
+            <button type="button" class="proj-filter" data-filter="ros" aria-pressed="false"><span data-i18n="filter_ros">Loco-Manipulation & ROS 2</span></button>
+            <button type="button" class="proj-filter" data-filter="rl" aria-pressed="false"><span data-i18n="filter_rl">Deep RL & Tactile</span></button>
+            <button type="button" class="proj-filter" data-filter="rt" aria-pressed="false"><span data-i18n="filter_rt">Temps réel & Embarqué</span></button>
+            <button type="button" class="proj-filter" data-filter="vision" aria-pressed="false"><span data-i18n="filter_vision">Vision 3D & Inspection</span></button>
+          </div>
+
+          <div class="space-y-10" id="projects-list">
+
+            <!-- PROJECT 1: KAIROS+ Mobile Manipulator -->
+            <article data-tags="ros rt rl" class="project-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl overflow-hidden hover:border-sky-500/40 transition-all duration-300">
+              <!-- Media Showcase -->
+              <div class="relative aspect-video sm:aspect-[21/9] bg-black overflow-hidden group">
+                <img src="assets/media/robot_kairos.webp" loading="lazy" decoding="async" alt="Robot KAIROS+ CiTIUS" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0a0f1d] via-black/40 to-transparent"></div>
+                
+                <!-- Video Trigger Overlay Button -->
+                <button type="button" class="video-modal-trigger absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/10 transition-colors group/btn cursor-pointer" data-video-webm="assets/media/video_1_Navigation_x2.webm" data-video-mp4="assets/media/video_1_Navigation_x2.mp4" data-video-src="assets/media/video_1_Navigation_x2.mp4" data-video-title="Robotnik KAIROS+ : Navigation Autonome Nav2 & Évitement d'Obstacles (CiTIUS)">
+                  <span class="flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-black/70 border border-white/20 text-white font-mono text-xs backdrop-blur-md group-hover/btn:scale-105 group-hover/btn:border-sky-400 group-hover/btn:bg-sky-500 group-hover/btn:text-slate-950 font-semibold shadow-lg shadow-sky-500/25 transition-all shadow-xl">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span data-i18n="btn_watch_nav">Voir la démo de navigation (MP4)</span>
+                  </span>
+                </button>
+
+                <!-- Project Badge / Context -->
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-black/80 border border-white/20 text-white backdrop-blur-md">
+                    CiTIUS • ROBOTA-SUDOE
+                  </span>
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-sky-950/80 border border-sky-500/30 text-amber-300 backdrop-blur-md">
+                    2026
+                  </span>
+                </div>
+              </div>
+
+              <!-- Content Breakdown -->
+              <div class="p-6 sm:p-8 space-y-6">
+                <div>
+                  <h4 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-sky-300 transition-colors">
+                    <span data-i18n="p1_title">Loco-Manipulation & Navigation Autonome : Robotnik KAIROS+</span>
+                  </h4>
+                  <p class="text-sky-400 font-mono text-xs mt-1" data-i18n="p1_sub">
+                    Plateforme omnidirectionnelle Mecanum 48V • Bras UR5e • Double LiDAR SICK 360° • ROS 2 Jazzy
+                  </p>
+                </div>
+
+                <!-- Secondary Video Triggers Row -->
+                <div class="flex flex-wrap items-center gap-2 pt-1">
+                  <span class="text-xs font-mono text-gray-500" data-i18n="p1_video_demos">Autres démos vidéo :</span>
+                  <button type="button" class="video-modal-trigger inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-sky-500/15 hover:border-sky-400/50 hover:bg-sky-950/20 text-sky-300 font-mono text-xs transition-all cursor-pointer" data-video-webm="assets/media/eval_kairos_rl.webm" data-video-mp4="assets/media/eval_kairos_rl.mp4" data-video-src="assets/media/eval_kairos_rl.mp4" data-video-title="Robotnik KAIROS+ : Évaluation DRL sous Gazebo Harmonic (CiTIUS)">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span data-i18n="btn_watch_kairos_rl">Évaluation DRL Gazebo (MP4)</span>
+                  </button>
+                  <button type="button" class="video-modal-trigger inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-sky-500/15 hover:border-sky-400/50 hover:bg-sky-950/20 text-amber-300 font-mono text-xs transition-all cursor-pointer" data-video-webm="assets/media/kairos_navigation_mosaique.webm" data-video-mp4="assets/media/kairos_navigation_mosaique.mp4" data-video-src="assets/media/kairos_navigation_mosaique.mp4" data-video-title="RBKairos+ : Mosaïque Sim-to-Real (Gazebo Harmonic, RViz2 Nav2 &amp; Mecanum)">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span data-i18n="btn_watch_mosaic">Mosaïque Sim-to-Real (4 vues)</span>
+                  </button>
+                </div>
+
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed" data-i18n="p1_desc">
+                  Contrôle bas niveau et navigation autonome du robot omnidirectionnel <strong>KAIROS+</strong> (CiTIUS). Pilote moteur Python natif CiA 402 sur SocketCAN (50 Hz), correction cinématique constructeur Gazebo, et fusion double LiDAR 360° pour Nav2.
+                </p>
+
+                <!-- Sim-to-Real : Gazebo vs robot physique -->
+                <div class="space-y-2">
+                  <div class="text-xs font-mono font-semibold text-sky-400" data-i18n="s2r_title">Sim-to-Real : même robot, deux mondes</div>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <button type="button" class="video-modal-trigger s2r-card group" data-video-webm="assets/media/eval_kairos_rl.webm" data-video-mp4="assets/media/eval_kairos_rl.mp4" data-video-title="Robotnik KAIROS+ : Évaluation DRL sous Gazebo Harmonic (CiTIUS)">
+                      <span class="s2r-badge s2r-sim">SIM</span>
+                      <span class="s2r-body"><strong data-i18n="s2r_p1_sim">Gazebo Harmonic</strong><span data-i18n="s2r_p1_sim_d">Évaluation de la politique DRL, correctif NaN Mecanum</span></span>
+                      <svg class="w-5 h-5 text-sky-400 fill-current flex-shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </button>
+                    <button type="button" class="video-modal-trigger s2r-card group" data-video-webm="assets/media/video_1_Navigation_x2.webm" data-video-mp4="assets/media/video_1_Navigation_x2.mp4" data-video-title="Robotnik KAIROS+ : Navigation Autonome Nav2 & Évitement d'Obstacles (CiTIUS)">
+                      <span class="s2r-badge s2r-real">REAL</span>
+                      <span class="s2r-body"><strong data-i18n="s2r_p1_real">Robot physique CiTIUS</strong><span data-i18n="s2r_p1_real_d">Nav2 + double LiDAR SICK, évitement d'obstacles</span></span>
+                      <svg class="w-5 h-5 text-sky-400 fill-current flex-shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Key Technical Highlights -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-sky-400 mt-0.5">▹</span>
+                    <span data-i18n="p1_pt1"><strong>Driver CANopen CiA 402 :</strong> Boucle déterministe 50 Hz avec trames SYNC (0x080) pilotant 4 variateurs AMC.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-sky-400 mt-0.5">▹</span>
+                    <span data-i18n="p1_pt2"><strong>Correction Bug Constructeur :</strong> Résolution division par zéro dans le package Mecanum ROS 2 (NaN éliminés).</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-sky-400 mt-0.5">▹</span>
+                    <span data-i18n="p1_pt3"><strong>Sécurité Active & Watchdog :</strong> Chien de garde logiciel 200 ms basculant en arrêt d'urgence sur coupure bus.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-sky-400 mt-0.5">▹</span>
+                    <span data-i18n="p1_pt4"><strong>Perception 360° :</strong> Fusion Ethernet de 2 LiDARs SICK TiM5xx en scan composite unifié pour Nav2.</span>
+                  </div>
+                </div>
+
+                <!-- Secondary Media Thumbnails -->
+                <div class="grid grid-cols-3 gap-3 pt-2">
+                  <div class="image-modal-trigger rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/50 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/costmap_nav2_kairos.webp" data-img-title="Costmap Nav2 KAIROS+ : Cartes de coût locales et globales">
+                    <img src="assets/media/costmap_nav2_kairos.webp" loading="lazy" decoding="async" alt="Costmap Nav2 KAIROS" class="w-full h-full object-cover">
+                  </div>
+                  <div class="image-modal-trigger rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/50 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/comparaison_LiDAR_viz.webp" data-img-title="Fusion Double LiDAR SICK TiM5xx : Nuage composite unifié 360°">
+                    <img src="assets/media/comparaison_LiDAR_viz.webp" loading="lazy" decoding="async" alt="Visualisation LiDAR SICK" class="w-full h-full object-cover">
+                  </div>
+                  <div class="image-modal-trigger rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/50 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/kairos_avant.webp" data-img-title="Robotnik KAIROS+ : Châssis omnidirectionnel Mecanum et bras UR5e">
+                    <img src="assets/media/kairos_avant.webp" loading="lazy" decoding="async" alt="KAIROS face avant" class="w-full h-full object-cover">
+                  </div>
+                </div>
+
+                <!-- Stack Pills -->
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-sky-500/15">
+                  <span class="stack-tag">ROS 2 Jazzy</span>
+                  <span class="stack-tag">Nav2</span>
+                  <span class="stack-tag">MoveIt 2</span>
+                  <span class="stack-tag">SocketCAN</span>
+                  <span class="stack-tag">CiA 402</span>
+                  <span class="stack-tag">Python 3</span>
+                  <span class="stack-tag">Gazebo Harmonic</span>
+                  <span class="stack-tag">SICK LiDAR</span>
+                  <span class="stack-tag">DualShock 4 Teleop</span>
+                </div>
+
+                <!-- DEEP-DIVE TECHNICAL DRAWER -->
+                <div class="pt-2">
+                  <button type="button" class="btn-deep-dive group flex items-center justify-between w-full py-2.5 px-3.5 rounded-xl bg-white/[0.03] border border-sky-500/15 hover:border-sky-500/40 hover:bg-sky-500/[0.08] transition-all text-xs font-mono text-gray-300 cursor-pointer" data-target="deep-dive-kairos" data-deepdive-key="p1_deepdive_btn" aria-expanded="false" aria-controls="deep-dive-kairos">
+                    <span class="flex items-center gap-2">
+                      <span class="deep-dive-icon text-sky-400 group-hover:scale-125 transition-transform inline-block">▸</span>
+                      <span class="deep-dive-label font-medium" data-i18n="p1_deepdive_btn">Dossier Technique & Architecture Système</span>
+                    </span>
+                    <span class="text-[10px] text-gray-500 font-mono hidden sm:inline" data-i18n="deepdive_hint">Architecture & Flowchart</span>
+                  </button>
+
+                  <div id="deep-dive-kairos" class="deep-dive-panel collapsed pt-4 border-t border-sky-500/15 mt-3 space-y-4">
+                    <div class="text-xs font-mono font-semibold text-sky-400" data-i18n="p1_deepdive_arch_title">
+                      Architecture Contrôle & Loco-Manipulation Temps Réel (ROS 2 Jazzy)
+                    </div>
+
+                    <!-- ASCII Architecture Flowchart -->
+                    <div class="arch-flow-box">
+                      <code>
+[LiDAR SICK TiM5xx / RGB-D] ──› <span class="arch-node-hl">Nav2 Costmaps & DWB Planner</span> ──┐
+                                                              ├──› <span class="arch-node-hl">[Coordinated Controller]</span> ──› [KAIROS+ UR5e]
+[Capteurs Tactiles Xela 3D] ──› <span class="arch-node-cyan">MoveIt 2 (OMPL & IK Fast)</span>     ──┤
+                                                              └──› <span class="arch-node-hl">[SocketCAN 50 Hz CiA 402 FSM]</span> ──› [4x Drives AMC DPCANTE]
+[PyTorch DRL PPO Policy]    ──────────────────────────────────┘
+                      </code>
+                    </div>
+
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono">
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p1_deepdive_b1"><strong>Machine d'État CiA 402 :</strong> FSM déterministe à 4 états (Switch on disabled → Ready → Switched on → Operation enabled) cadencée sur trame SYNC.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p1_deepdive_b2"><strong>Tolérance aux Pannes & Sécurité :</strong> Chien de garde logiciel 200 ms déclenchant un Quick Stop (0x0002) sur rupture de trames ou gigue bus.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p1_deepdive_b3"><strong>Correction Géométrique URDF :</strong> Résolution du facteur cinématique de rayon de roue Mecanum, éliminant les divergences odométriques.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p1_deepdive_b4"><strong>Pipeline de Navigation Nav2 :</strong> Agrégation de 2 flux SICK CoLa-A et synchronisation temporelle TF pour planification DWB / NavFn.</span>
+                      </li>
+                    </ul>
+
+                    <!-- Math -->
+                    <div class="math-block">
+                      <div class="math-title" data-i18n="math_title">Formalisation</div>
+                      <div class="math-eq">ω<sub>FL</sub> = (v<sub>x</sub> − v<sub>y</sub> − (l<sub>x</sub>+l<sub>y</sub>)·ω<sub>z</sub>) / r &nbsp;&nbsp; ω<sub>FR</sub> = (v<sub>x</sub> + v<sub>y</sub> + (l<sub>x</sub>+l<sub>y</sub>)·ω<sub>z</sub>) / r</div>
+                      <div class="math-eq">ω<sub>RL</sub> = (v<sub>x</sub> + v<sub>y</sub> − (l<sub>x</sub>+l<sub>y</sub>)·ω<sub>z</sub>) / r &nbsp;&nbsp; ω<sub>RR</sub> = (v<sub>x</sub> − v<sub>y</sub> + (l<sub>x</sub>+l<sub>y</sub>)·ω<sub>z</sub>) / r</div>
+                      <div class="math-note" data-i18n="math_p1_note">Cinématique inverse Mecanum (convention standard). Un rayon de roue r nul dans la description robot produisait des NaN : c'est le bug constructeur corrigé.</div>
+                    </div>
+                    <!-- Code excerpt -->
+                    <div class="code-block">
+                      <div class="code-title"><span data-i18n="code_title">Extrait simplifié (illustratif)</span><span>Python • CiA 402</span></div>
+<pre><code><span class="c-cm"># Machine d'état CiA 402 : Controlword (0x6040) selon le Statusword (0x6041)</span>
+CW_SHUTDOWN, CW_SWITCH_ON, CW_ENABLE_OP, CW_FAULT_RESET, CW_QUICK_STOP = 0x06, 0x07, 0x0F, 0x80, 0x02
+WATCHDOG_S = 0.200
+
+<span class="c-kw">def</span> <span class="c-fn">next_controlword</span>(sw: int) -&gt; int:
+    <span class="c-kw">if</span> sw &amp; 0x4F == 0x08:  <span class="c-kw">return</span> CW_FAULT_RESET   <span class="c-cm"># Fault</span>
+    <span class="c-kw">if</span> sw &amp; 0x4F == 0x40:  <span class="c-kw">return</span> CW_SHUTDOWN      <span class="c-cm"># Switch on disabled</span>
+    <span class="c-kw">if</span> sw &amp; 0x6F == 0x21:  <span class="c-kw">return</span> CW_SWITCH_ON     <span class="c-cm"># Ready to switch on</span>
+    <span class="c-kw">return</span> CW_ENABLE_OP                              <span class="c-cm"># Switched on / Operation enabled</span>
+
+<span class="c-cm"># Boucle 50 Hz cadencée par la trame SYNC (0x080)</span>
+<span class="c-kw">if</span> time.monotonic() - last_rx &gt; WATCHDOG_S:
+    send_controlword(CW_QUICK_STOP)   <span class="c-cm"># arrêt sécurisé si le bus se tait</span></code></pre>
+                      <div class="code-note" data-i18n="code_note">Version pédagogique : le code complet est disponible sur demande.</div>
+                    </div>
+
+                    <div class="p-3 rounded-lg bg-black/60 border border-sky-500/15 text-[11px] font-mono text-gray-400 flex items-center gap-2">
+                      <span class="text-sky-400">ℹ</span>
+                      <span data-i18n="p1_integrity">Note d'intégrité : Fichiers de configuration URDF/Xacro, packages ROS 2 et enregistrements de trajectoires (ROS 2 bag) disponibles sur demande pour revue technique.</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+
+            <!-- PROJECT 2: Adaptive Grasping & Deep RL -->
+            <article data-tags="rl rt" class="project-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl overflow-hidden hover:border-sky-500/40 transition-all duration-300">
+              <!-- Media Showcase -->
+              <div class="relative aspect-video sm:aspect-[21/9] bg-black overflow-hidden group">
+                <img src="assets/media/montage_tesollo_ur5e.webp" loading="lazy" decoding="async" alt="Main Tesollo 20-DoF et bras UR5e" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
+                <div class="absolute inset-0 bg-gradient-to-t from-[#0a0f1d] via-black/40 to-transparent"></div>
+                
+                <!-- Primary Video Trigger Button (Doll manipulation) -->
+                <button type="button" class="video-modal-trigger absolute inset-0 flex items-center justify-center bg-black/30 hover:bg-black/10 transition-colors group/btn cursor-pointer" data-video-webm="assets/media/doll_manipulation_x2.webm" data-video-mp4="assets/media/doll_manipulation_x2.mp4" data-video-src="assets/media/doll_manipulation_x2.mp4" data-video-title="Préhension Dextre Adaptative : Démoulage Poupée Souple (Main Tesollo 20-DoF & UR5e)">
+                  <span class="flex items-center gap-2.5 px-4 py-2.5 rounded-full bg-black/70 border border-white/20 text-white font-mono text-xs backdrop-blur-md group-hover/btn:scale-105 group-hover/btn:border-cyan-400 group-hover/btn:bg-cyan-500 group-hover/btn:text-black transition-all shadow-xl">
+                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span data-i18n="btn_watch_manip">Manipulation corps souple (MP4)</span>
+                  </span>
+                </button>
+
+                <!-- Project Badge / Context -->
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-black/80 border border-white/20 text-white backdrop-blur-md">
+                    CiTIUS • Recherche DRL
+                  </span>
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-cyan-950/80 border border-cyan-500/30 text-cyan-300 backdrop-blur-md">
+                    2026
+                  </span>
+                </div>
+              </div>
+
+              <!-- Content Breakdown -->
+              <div class="p-6 sm:p-8 space-y-6">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h4 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-cyan-300 transition-colors">
+                      <span data-i18n="p2_title">Préhension Adaptative Dextre & Deep Reinforcement Learning</span>
+                    </h4>
+                    <p class="text-cyan-400 font-mono text-xs mt-1" data-i18n="p2_sub">
+                      Main Anthropomorphe Tesollo 20-DoF • Capteurs Tactiles 3D Xela uSkin • Effort 6 Axes OnRobot • PyTorch PPO
+                    </p>
+                  </div>
+                </div>
+
+                <!-- Secondary Video Triggers Row -->
+                <div class="flex flex-wrap items-center gap-2 pt-1">
+                  <span class="text-xs font-mono text-gray-500">Démos vidéo disponibles :</span>
+                  <button type="button" class="video-modal-trigger inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/5 border border-sky-500/15 hover:border-cyan-400/50 hover:bg-cyan-950/20 text-cyan-300 font-mono text-xs transition-all cursor-pointer" data-video-webm="assets/media/mallette_manipulation_x2.webm" data-video-mp4="assets/media/mallette_manipulation_x2.mp4" data-video-src="assets/media/mallette_manipulation_x2.mp4" data-video-title="Préhension Charges Lourdes : Levage Mallette 1,9 kg avec Capteurs Tactiles (CiTIUS)">
+                    <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span data-i18n="btn_watch_heavy">Levage charge 1,9 kg (MP4)</span>
+                  </button>
+                </div>
+
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed" data-i18n="p2_desc">
+                  Préhension dextre et Deep RL pour manipulation d'objets déformables (poupée vinyle) et charges lourdes (mallette 1,9 kg). Intégration de capteurs tactiles 3D Xela (500 Hz), régulation d'effort 6 axes OnRobot (100 Hz, pic 22,96 N), et entraînement PPO accéléré sous Gazebo Harmonic.
+                </p>
+
+                <!-- Dedicated Force Telemetry & Mallette Lift Showcase -->
+                <div class="p-4 rounded-xl bg-black/60 border border-cyan-500/25 space-y-3">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-cyan-500/15 pb-2">
+                    <div class="flex items-center gap-2">
+                      <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                      <span class="text-cyan-300 font-mono font-bold text-xs uppercase tracking-wider" data-i18n="p2_force_curve_title">
+                        Télémétrie d'Effort Réel : Levage Charge 1,9 kg
+                      </span>
+                    </div>
+                    <button type="button" class="video-modal-trigger inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-cyan-950/60 border border-cyan-500/40 text-cyan-300 font-mono text-[11px] hover:bg-cyan-900/50 cursor-pointer transition-colors" data-video-webm="assets/media/mallette_manipulation_x2.webm" data-video-mp4="assets/media/mallette_manipulation_x2.mp4" data-video-src="assets/media/mallette_manipulation_x2.mp4" data-video-title="Préhension Charges Lourdes : Levage Mallette 1,9 kg (Main Tesollo 20-DoF & OnRobot HEX-E)">
+                      <svg class="w-3 h-3 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                      <span data-i18n="btn_watch_heavy_short">Voir la vidéo du levage</span>
+                    </button>
+                  </div>
+
+                  <div class="grid grid-cols-1 md:grid-cols-12 gap-3.5 items-center">
+                    <div class="md:col-span-4 rounded-lg overflow-hidden border border-cyan-500/20 aspect-video bg-black relative group/thumb cursor-pointer image-modal-trigger" data-img-src="assets/media/mallette_fin_mvt.webp" data-img-title="Main Tesollo 20-DoF : Rétention et levage rigide de la mallette 1,9 kg">
+                      <img src="assets/media/mallette_fin_mvt.webp" loading="lazy" decoding="async" alt="Levage mallette 1,9 kg" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                      <div class="absolute bottom-0 inset-x-0 bg-black/80 px-2 py-0.5 text-[10px] font-mono text-cyan-300">Levage physique (1,9 kg)</div>
+                    </div>
+                    <div class="md:col-span-8 rounded-lg overflow-hidden border border-cyan-500/30 bg-black relative group/thumb cursor-pointer image-modal-trigger" data-img-src="assets/media/figure_capteur_efforts_mallette_1900g_norme.webp" data-img-title="Courbe OnRobot HEX-E : Norme d'effort ||F|| et de couple ||T|| lors du levage 1,9 kg">
+                      <img src="assets/media/figure_capteur_efforts_mallette_1900g_norme.webp" loading="lazy" decoding="async" alt="Courbe capteur d'effort OnRobot HEX-E levage mallette 1,9 kg" class="w-full h-auto object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                      <div class="absolute bottom-0 inset-x-0 bg-black/80 px-2 py-0.5 text-[10px] font-mono text-cyan-300 flex items-center justify-between">
+                        <span>Norme ||F|| & ||T|| OnRobot HEX-E (100 Hz)</span>
+                        <span class="text-gray-400 text-[9px]">Cliquer pour agrandir</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <p class="text-xs font-mono text-gray-300 leading-relaxed pt-1" data-i18n="p2_force_curve_desc">
+                    Norme d'effort ||F|| mesurée au poignet par le capteur 6 axes OnRobot HEX-E (100 Hz). Plateau stabilisé à 18,6 N (charge m·g) et pic dynamique à 22,96 N, validant le maintien rigide sans glissement ni surcharge.
+                  </p>
+                </div>
+
+                <!-- Deep RL : real TensorBoard curves -->
+                <div class="p-4 rounded-xl bg-black/60 border border-cyan-500/25 space-y-3">
+                  <div class="flex items-center gap-2 border-b border-cyan-500/15 pb-2">
+                    <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    <span class="text-cyan-300 font-mono font-bold text-xs uppercase tracking-wider" data-i18n="p2_rl_title">Convergence PPO réelle : Niveau 0 Reach (4M pas)</span>
+                  </div>
+                  <div class="image-modal-trigger rounded-lg overflow-hidden border border-cyan-500/30 bg-white cursor-pointer" data-img-src="assets/media/rl_level0_metrics.webp" data-img-title="TensorBoard : fps, longueur d'épisode et récompense moyenne (PPO, niveau 0 Reach, 4M pas)">
+                    <img src="assets/media/rl_level0_metrics.webp" loading="lazy" decoding="async" alt="Courbes TensorBoard PPO niveau 0 : fps, ep_len_mean, ep_rew_mean" class="w-full h-auto">
+                  </div>
+                  <div class="grid grid-cols-3 gap-2 text-center font-mono">
+                    <div class="metric-card rounded-lg border border-cyan-500/20 bg-[#0a0f1d] p-2"><div class="text-cyan-300 font-bold text-sm">-360 → +95</div><div class="text-[10px] text-gray-400" data-i18n="p2_rl_m1">Récompense moyenne</div></div>
+                    <div class="metric-card rounded-lg border border-cyan-500/20 bg-[#0a0f1d] p-2"><div class="text-cyan-300 font-bold text-sm">400 → ~115</div><div class="text-[10px] text-gray-400" data-i18n="p2_rl_m2">Pas par épisode</div></div>
+                    <div class="metric-card rounded-lg border border-cyan-500/20 bg-[#0a0f1d] p-2"><div class="text-cyan-300 font-bold text-sm">4M</div><div class="text-[10px] text-gray-400" data-i18n="p2_rl_m3">Pas d'entraînement</div></div>
+                  </div>
+                  <p class="text-xs font-mono text-gray-300 leading-relaxed" data-i18n="p2_rl_desc">Courbes TensorBoard brutes (lissage EMA 0,6). La politique atteint la cible en trois fois moins de pas qu'au départ.</p>
+                </div>
+
+                <!-- Sim-to-Real comparison slider (Gazebo vs real hand) -->
+                <div class="space-y-2">
+                  <div class="text-xs font-mono font-semibold text-cyan-400" data-i18n="s2r_title">Sim-to-Real : même robot, deux mondes</div>
+                  <div class="compare-slider rounded-xl overflow-hidden border border-cyan-500/25 bg-black" data-compare>
+                    <img src="assets/media/main_tesollo.webp" loading="lazy" decoding="async" alt="Main Tesollo réelle montée sur UR5e" class="compare-img">
+                    <img src="assets/media/tesollo_gazebo.webp" loading="lazy" decoding="async" alt="Main Tesollo simulée sous Gazebo Harmonic" class="compare-img compare-top">
+                    <span class="s2r-badge s2r-sim compare-label-l">SIM : Gazebo Harmonic</span>
+                    <span class="s2r-badge s2r-real compare-label-r">REAL : Tesollo 20-DoF</span>
+                    <input type="range" min="0" max="100" value="50" class="compare-range" aria-label="Comparer simulation et réel">
+                    <div class="compare-handle" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <!-- Key Highlights -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-1">
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-cyan-400 mt-0.5">▹</span>
+                    <span data-i18n="p2_pt1"><strong>Télémétrie Tactile 3D :</strong> 4 matrices Xela uSkin (500 Hz, UART 3,0 Mbps) avec contrôle de flux RTS/CTS.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-cyan-400 mt-0.5">▹</span>
+                    <span data-i18n="p2_pt2"><strong>Contrôle d'Effort Poignet :</strong> Capteur 6 axes OnRobot HEX-E (100 Hz, palier 18,6 N, pic 22,96 N).</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-cyan-400 mt-0.5">▹</span>
+                    <span data-i18n="p2_pt3"><strong>Curriculum PPO 4 Paliers :</strong> Progression modulaire Reach (6D) → Pick (7D) → Place (7D) → Tâche (21D).</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-cyan-400 mt-0.5">▹</span>
+                    <span data-i18n="p2_pt4"><strong>Accélération Gazebo Harmonic :</strong> Temps d'entraînement réduit de 20h à 8h42 (4M pas, succès > 95%).</span>
+                  </div>
+                </div>
+
+                <!-- Secondary Media Thumbnails: Matched precisely to project phases -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1">
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/figure_capteur_efforts_mallette_1900g.webp" data-img-title="Capteur OnRobot HEX-E : Composantes triaxiales Fx, Fy, Fz et couples Tx, Ty, Tz">
+                    <img src="assets/media/figure_capteur_efforts_mallette_1900g.webp" loading="lazy" decoding="async" alt="Efforts triaxiaux OnRobot HEX-E" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Composantes 3D (F & T)</div>
+                  </div>
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/figure_capteur_effort_doll_norme.webp" data-img-title="Capteur OnRobot HEX-E : Norme d'effort lors de la manipulation du corps souple (vinyle)">
+                    <img src="assets/media/figure_capteur_effort_doll_norme.webp" loading="lazy" decoding="async" alt="Courbe capteur effort corps souple" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Courbe effort corps souple</div>
+                  </div>
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/tesollo_xela_setup.webp" data-img-title="Banc expérimental CiTIUS : Main Tesollo DG-5F 20-DoF, visualisation tactile Xela 3D et bras Franka">
+                    <img src="assets/media/tesollo_xela_setup.webp" loading="lazy" decoding="async" alt="Banc expérimental Tesollo Xela 3D" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Banc Tesollo + Xela 3D</div>
+                  </div>
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/mallette_debut_mvt.webp" data-img-title="Phase d'approche et alignement de la main Tesollo avant saisie de la mallette">
+                    <img src="assets/media/mallette_debut_mvt.webp" loading="lazy" decoding="async" alt="Phase d'approche mallette" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Approche mallette</div>
+                  </div>
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/doll_pickandplace_debut.webp" data-img-title="Préhension adaptative de corps souple (poupée vinyle) avec matrices tactiles actives">
+                    <img src="assets/media/doll_pickandplace_debut.webp" loading="lazy" decoding="async" alt="Préhension poupée souple" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Corps souple</div>
+                  </div>
+                  <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-cyan-400/50 transition-all" data-img-src="assets/media/xela_tactile_main_objet.webp" data-img-title="Matrices tactiles Xela uSkin 3D intégrées sur les phalanges de la main Tesollo">
+                    <img src="assets/media/xela_tactile_main_objet.webp" loading="lazy" decoding="async" alt="Capteurs tactiles Xela sur main" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                    <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-cyan-300 truncate">Matrices Xela 3D</div>
+                  </div>
+                </div>
+
+                <!-- Stack Pills -->
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-sky-500/15">
+                  <span class="stack-tag">PyTorch</span>
+                  <span class="stack-tag">Gymnasium</span>
+                  <span class="stack-tag">PPO</span>
+                  <span class="stack-tag">Tesollo 20-DoF</span>
+                  <span class="stack-tag">Xela uSkin 3D</span>
+                  <span class="stack-tag">OnRobot HEX-E</span>
+                  <span class="stack-tag">Gazebo Harmonic</span>
+                  <span class="stack-tag">SocketCAN</span>
+                  <span class="stack-tag">Curriculum Learning</span>
+                </div>
+
+                <!-- DEEP-DIVE TECHNICAL DRAWER -->
+                <div class="pt-2">
+                  <button type="button" class="btn-deep-dive group flex items-center justify-between w-full py-2.5 px-3.5 rounded-xl bg-white/[0.03] border border-sky-500/15 hover:border-cyan-500/40 hover:bg-cyan-500/[0.06] transition-all text-xs font-mono text-gray-300 cursor-pointer" data-target="deep-dive-tesollo" data-deepdive-key="p2_deepdive_btn" aria-expanded="false" aria-controls="deep-dive-tesollo">
+                    <span class="flex items-center gap-2">
+                      <span class="deep-dive-icon text-cyan-400 group-hover:scale-125 transition-transform inline-block">▸</span>
+                      <span class="deep-dive-label font-medium" data-i18n="p2_deepdive_btn">Dossier Technique & Architecture DRL</span>
+                    </span>
+                    <span class="text-[10px] text-gray-500 font-mono hidden sm:inline" data-i18n="deepdive_hint">Architecture & Flowchart</span>
+                  </button>
+
+                  <div id="deep-dive-tesollo" class="deep-dive-panel collapsed pt-4 border-t border-sky-500/15 mt-3 space-y-4">
+                    <div class="text-xs font-mono font-semibold text-cyan-400" data-i18n="p2_deepdive_arch_title">
+                      Pipeline d'Apprentissage DRL & Télémétrie Tactile
+                    </div>
+
+                    <!-- Flow Diagram -->
+                    <div class="arch-flow-box">
+                      <code>
+[uSkin 3D (4x 500 Hz UART)] ──┐
+[OnRobot HEX-E (100 Hz F/T)] ─┼──› <span class="arch-node-cyan">[Observation Vector (21D)]</span> ──› <span class="arch-node-hl">[PyTorch PPO Policy]</span> ──› [Target Joint Angles]
+[Gazebo Harmonic Simulation] ─┘
+Curriculum: Palier 1 Reach (6D) ──› Palier 2 Pick (7D) ──› Palier 3 Place (7D) ──› Palier 4 Full Task (21D)
+                      </code>
+                    </div>
+
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono">
+                      <li class="flex items-start gap-2">
+                        <span class="text-cyan-400 mt-0.5">▹</span>
+                        <span data-i18n="p2_deepdive_b1"><strong>Protocole Bus UART Xela :</strong> Trames binaires 16 octets cadencées à 500 Hz avec contrôle matériel RTS/CTS pour prévenir tout débordement de tampon.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-cyan-400 mt-0.5">▹</span>
+                        <span data-i18n="p2_deepdive_b2"><strong>Régulation d'Effort Hybride :</strong> Asservissement position/force OnRobot HEX-E (100 Hz) garantissant un maintien stable sans écrasement ni glissement.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-cyan-400 mt-0.5">▹</span>
+                        <span data-i18n="p2_deepdive_b3"><strong>Espace d'Action & Observation :</strong> Vecteur 21D combinant positions articulaires Tesollo, vitesses mesurées, forces de contact et gradients de pression 3D.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-cyan-400 mt-0.5">▹</span>
+                        <span data-i18n="p2_deepdive_b4"><strong>Convergence PPO :</strong> Récompense composite (distance euclidienne TCP, stabilité de contact, pénalité énergétique) entraînée sous Gazebo Harmonic.</span>
+                      </li>
+                    </ul>
+
+                    <!-- Math -->
+                    <div class="math-block">
+                      <div class="math-title" data-i18n="math_title">Formalisation</div>
+                      <div class="math-eq">R<sub>t</sub> = −α·‖p<sub>TCP</sub> − p<sub>cible</sub>‖ + β·𝟙<sub>contact stable</sub> − γ·‖a<sub>t</sub>‖²</div>
+                      <div class="math-eq">L<sup>CLIP</sup>(θ) = E<sub>t</sub>[ min( r<sub>t</sub>(θ)·Â<sub>t</sub> , clip(r<sub>t</sub>(θ), 1−ε, 1+ε)·Â<sub>t</sub> ) ]</div>
+                      <div class="math-eq">F<sub>plateau</sub> ≈ m·g = 1,9 × 9,81 ≈ <strong>18,6 N</strong> &nbsp;(mesuré : 18,6 N, pic 22,96 N)</div>
+                      <div class="math-note" data-i18n="math_p2_note">Récompense composite (distance TCP, stabilité de contact, pénalité énergétique), objectif PPO clippé, et vérification physique du plateau d'effort.</div>
+                    </div>
+
+                    <div class="p-3 rounded-lg bg-black/60 border border-sky-500/15 text-[11px] font-mono text-gray-400 flex items-center gap-2">
+                      <span class="text-cyan-400">ℹ</span>
+                      <span data-i18n="p2_integrity">Note d'intégrité : Modèles de simulation Gazebo Harmonic, métriques de convergence PPO et logs de télémétrie UART disponibles sur demande.</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+
+            <!-- PROJECT 3: Remain SUDOE Autonomous 3D Inspection -->
+            <article data-tags="vision ros" class="project-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl overflow-hidden hover:border-purple-500/40 transition-all duration-300">
+              <!-- Pipeline showcase (captures de la cellule en cours de mise à jour) -->
+              <div class="relative bg-gradient-to-br from-[#0b1020] to-[#120a24] border-b border-purple-500/20 px-6 py-8 sm:py-10">
+                <div class="absolute top-4 left-4 flex flex-wrap gap-2">
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-black/80 border border-white/20 text-white">SIGMA Clermont • Interreg Sudoe</span>
+                  <span class="px-2.5 py-1 rounded-md text-[11px] font-mono bg-purple-950/80 border border-purple-500/30 text-purple-300">2025 - 2026</span>
+                </div>
+                <div class="pt-8 grid grid-cols-2 sm:grid-cols-5 gap-3 text-center font-mono text-[11px]">
+                  <div class="pipe-node">RealSense<br>D435</div>
+                  <div class="pipe-node">OpenCV<br><span class="text-gray-400" data-i18n="p3_node_pre">prétraitement</span></div>
+                  <div class="pipe-node pipe-node-hl">U-Net<br><span>Dice 0,88</span></div>
+                  <div class="pipe-node pipe-node-hl">ResNet18<br><span>94 %</span></div>
+                  <div class="pipe-node">MoveIt 2<br><span class="text-gray-400">5 poses</span></div>
+                </div>
+                <p class="mt-5 text-center text-[11px] font-mono text-purple-300/80" data-i18n="p3_visual_soon">Captures de la cellule d'inspection : mise à jour en cours</p>
+              </div>
+
+              <!-- Content Breakdown -->
+              <div class="p-6 sm:p-8 space-y-6">
+                <div>
+                  <h4 class="font-display font-bold text-xl sm:text-2xl text-white group-hover:text-purple-300 transition-colors">
+                    <span data-i18n="p3_title">Inspection Robotisée 3D & Vision Industrielle IA</span>
+                  </h4>
+                  <p class="text-purple-400 font-mono text-xs mt-1" data-i18n="p3_sub">
+                    Bras UR3e • MoveIt 2 (OMPL) • PyTorch U-Net & ResNet18 • Intel RealSense D435
+                  </p>
+                </div>
+
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed" data-i18n="p3_desc">
+                  Cellule d'inspection surfacique robotisée sur bras UR3e. Pipeline vision IA à deux étages : segmentation fine de défauts (<strong>U-Net Dice : 0,88</strong>) et classification (<strong>ResNet18 : 94%</strong>), couplé à une trajectoire hémisphérique sans collision MoveIt 2 (cycle 45 s).
+                </p>
+
+                <!-- Key Technical Highlights -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 pt-2">
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-purple-400 mt-0.5">▹</span>
+                    <span data-i18n="p3_pt1"><strong>Vision IA à 2 Étages :</strong> Segmentation U-Net (Dice : 0,88) et classification catégorielle ResNet18 (94% de précision).</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-purple-400 mt-0.5">▹</span>
+                    <span data-i18n="p3_pt2"><strong>Asservissement Hémisphérique :</strong> Modèle sténopé projetant 5 poses optimales en quaternions sous MoveIt 2.</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-purple-400 mt-0.5">▹</span>
+                    <span data-i18n="p3_pt3"><strong>Planification MoveIt 2 :</strong> Évitement d'obstacles géométrique en temps réel (cycle de 45 s, 80% d'accessibilité).</span>
+                  </div>
+                  <div class="flex items-start gap-2.5 text-xs text-gray-300 font-mono">
+                    <span class="text-purple-400 mt-0.5">▹</span>
+                    <span data-i18n="p3_pt4"><strong>Simulation Ignition Gazebo 6 :</strong> Validation ROS 2 Humble, fusion capteurs caméra-bras et scènes reproductibles.</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-2 pt-2 border-t border-sky-500/15">
+                  <span class="stack-tag">UR3e</span>
+                  <span class="stack-tag">MoveIt 2</span>
+                  <span class="stack-tag">OMPL</span>
+                  <span class="stack-tag">PyTorch</span>
+                  <span class="stack-tag">ROS 2 Humble</span>
+                  <span class="stack-tag">U-Net</span>
+                  <span class="stack-tag">ResNet18</span>
+                  <span class="stack-tag">OpenCV</span>
+                  <span class="stack-tag">RealSense D435</span>
+                </div>
+
+                <!-- DEEP-DIVE TECHNICAL DRAWER -->
+                <div class="pt-2">
+                  <button type="button" class="btn-deep-dive group flex items-center justify-between w-full py-2.5 px-3.5 rounded-xl bg-white/[0.03] border border-sky-500/15 hover:border-purple-500/40 hover:bg-purple-500/[0.06] transition-all text-xs font-mono text-gray-300 cursor-pointer" data-target="deep-dive-remain" data-deepdive-key="p3_deepdive_btn" aria-expanded="false" aria-controls="deep-dive-remain">
+                    <span class="flex items-center gap-2">
+                      <span class="deep-dive-icon text-purple-400 group-hover:scale-125 transition-transform inline-block">▸</span>
+                      <span class="deep-dive-label font-medium" data-i18n="p3_deepdive_btn">Dossier Technique & Pipeline Vision IA</span>
+                    </span>
+                    <span class="text-[10px] text-gray-500 font-mono hidden sm:inline" data-i18n="deepdive_hint">Architecture & Flowchart</span>
+                  </button>
+
+                  <div id="deep-dive-remain" class="deep-dive-panel collapsed pt-4 border-t border-sky-500/15 mt-3 space-y-4">
+                    <div class="text-xs font-mono font-semibold text-purple-400" data-i18n="p3_deepdive_arch_title">
+                      Pipeline Vision Artificielle Hybride & Contrôle Cinématique MoveIt 2
+                    </div>
+
+                    <div class="arch-flow-box">
+                      <code>
+[Intel RealSense D435] ──› [Prétraitement OpenCV] ──› <span class="arch-node-purple">[U-Net Segmentation (Dice 0.88)]</span>
+                                                  ──› <span class="arch-node-hl">[ResNet18 Classification (94% Acc)]</span>
+                                                  ──› <span class="arch-node-cyan">[MoveIt 2 Visual Servoing (5 Poses)]</span> ──› [Bras UR3e]
+                      </code>
+                    </div>
+
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono">
+                      <li class="flex items-start gap-2">
+                        <span class="text-purple-400 mt-0.5">▹</span>
+                        <span data-i18n="p3_deepdive_b1"><strong>Segmentation & Classification :</strong> Pipeline séquentiel U-Net (Dice score 0,88) pour la détection pixel des défauts couplé à ResNet18 (94% d'exactitude).</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-purple-400 mt-0.5">▹</span>
+                        <span data-i18n="p3_deepdive_b2"><strong>Calibrage Œil-Main & Servoing :</strong> Modélisation sténopé reliant le repère optique caméra D435 au repère TCP UR3e par matrice homogène 4x4.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-purple-400 mt-0.5">▹</span>
+                        <span data-i18n="p3_deepdive_b3"><strong>Planification OMPL RRT-Connect :</strong> Génération de trajectoires sous contraintes d'évitement de volumes de protection polygonaux (cycle 45 s).</span>
+                      </li>
+                    </ul>
+
+                    <!-- Math -->
+                    <div class="math-block">
+                      <div class="math-title" data-i18n="math_title">Formalisation</div>
+                      <div class="math-eq">Dice = 2·|A ∩ B| / (|A| + |B|) = <strong>0,88</strong> &nbsp;(U-Net)</div>
+                      <div class="math-eq">u = f<sub>x</sub>·X/Z + c<sub>x</sub> &nbsp;&nbsp; v = f<sub>y</sub>·Y/Z + c<sub>y</sub> &nbsp;&nbsp; <sup>base</sup>T<sub>cam</sub> = <sup>base</sup>T<sub>TCP</sub> · <sup>TCP</sup>T<sub>cam</sub></div>
+                      <div class="math-note" data-i18n="math_p3_note">Score de segmentation, modèle sténopé de la caméra et chaîne de transformations œil-main vers la base du bras.</div>
+                    </div>
+
+                    <div class="p-3 rounded-lg bg-black/60 border border-sky-500/15 text-[11px] font-mono text-gray-400 flex items-center gap-2">
+                      <span class="text-purple-400">ℹ</span>
+                      <span data-i18n="p3_integrity">Note d'intégrité : Poids des modèles U-Net et ResNet18, métriques de segmentation et scènes Gazebo disponibles sur demande.</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+
+            <!-- PROJECT 4: Multimodal Humanoid Robotic Head -->
+            <article data-tags="vision rt" class="project-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl overflow-hidden hover:border-sky-500/40 transition-all duration-300">
+              <div class="p-6 sm:p-8 space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="px-2.5 py-0.5 rounded text-[10px] font-mono bg-sky-950/80 border border-sky-500/30 text-amber-300">
+                      SIGMA Clermont • Projet Annuel 3A
+                    </span>
+                    <span class="text-xs font-mono text-gray-500">2026 - 2027</span>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-full text-[10px] font-mono bg-white/5 text-sky-400 border border-sky-500/30 animate-pulse" data-i18n="p4_status">
+                    En cours de déploiement
+                  </span>
+                </div>
+
+                <h4 class="font-display font-bold text-xl sm:text-2xl text-white" data-i18n="p4_title">
+                  Tête Robotique Humanoïde Multimodale & IA Embarquée Locale
+                </h4>
+                <p class="text-sky-400 font-mono text-xs" data-i18n="p4_sub">
+                  Suivi Facial MediaPipe • Audio Spatial DoA 360° • LLM Local Ollama • Mécanismes 3D EyeMech & InMoov
+                </p>
+
+                <p class="text-gray-300 text-sm leading-relaxed" data-i18n="p4_desc">
+                  Tête humanoïde expressive mécatronique et vocale <strong>100% locale sans cloud</strong>. Vision active MediaPipe (regard binoculaire 6 servos), localisation sonore 360° DoA (cou 2-DoF), et pipeline vocal temps réel (Silero VAD → faster-whisper → Ollama LLaMA 3.2 → Piper TTS).
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-gray-300 font-mono pt-1">
+                  <div class="flex items-start gap-2">
+                    <span class="text-sky-400">▹</span>
+                    <span data-i18n="p4_pt1"><strong>Mécanique Articulée :</strong> Regard binoculaire EyeMech (6 micro-servos) et cou 2-DoF pan/tilt (20 kg·cm).</span>
+                  </div>
+                  <div class="flex items-start gap-2">
+                    <span class="text-sky-400">▹</span>
+                    <span data-i18n="p4_pt2"><strong>Perception Temps Réel :</strong> Direction sonore 360° (Seeed reSpeaker) et asservissement visuel du regard sur visage.</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-wrap gap-1.5 pt-3 border-t border-sky-500/15">
+                  <span class="stack-tag">Python</span>
+                  <span class="stack-tag">MediaPipe</span>
+                  <span class="stack-tag">Ollama LLM</span>
+                  <span class="stack-tag">Whisper</span>
+                  <span class="stack-tag">PCA9685 I2C</span>
+                  <span class="stack-tag">Raspberry Pi 5</span>
+                  <span class="stack-tag">Impression 3D</span>
+                </div>
+
+                <!-- DEEP-DIVE TECHNICAL DRAWER -->
+                <div class="pt-2">
+                  <button type="button" class="btn-deep-dive group flex items-center justify-between w-full py-2.5 px-3.5 rounded-xl bg-white/[0.03] border border-sky-500/15 hover:border-sky-500/40 hover:bg-sky-500/[0.08] transition-all text-xs font-mono text-gray-300 cursor-pointer" data-target="deep-dive-head" data-deepdive-key="p4_deepdive_btn" aria-expanded="false" aria-controls="deep-dive-head">
+                    <span class="flex items-center gap-2">
+                      <span class="deep-dive-icon text-sky-400 group-hover:scale-125 transition-transform inline-block">▸</span>
+                      <span class="deep-dive-label font-medium" data-i18n="p4_deepdive_btn">Dossier Technique & Architecture Edge AI</span>
+                    </span>
+                    <span class="text-[10px] text-gray-500 font-mono hidden sm:inline" data-i18n="deepdive_hint">Architecture & Flowchart</span>
+                  </button>
+
+                  <div id="deep-dive-head" class="deep-dive-panel collapsed pt-4 border-t border-sky-500/15 mt-3 space-y-4">
+                    <div class="text-xs font-mono font-semibold text-sky-400" data-i18n="p4_deepdive_arch_title">
+                      Architecture Multimodale Temps Réel 100% Locale (Zero Cloud)
+                    </div>
+
+                    <div class="arch-flow-box">
+                      <code>
+[Seeed reSpeaker Mic Array] ──› [DoA 360° Localization] ──› <span class="arch-node-hl">[Asservissement Cou Pan/Tilt (2-DoF)]</span>
+[Camera MediaPipe Mesh]     ──› <span class="arch-node-cyan">[Regard Binoculaire EyeMech (6-DoF)]</span>
+[Silero VAD + Whisper]      ──› <span class="arch-node-purple">[LLM Local Ollama LLaMA 3.2]</span> ──› [Piper TTS + Rhubarb Lip Sync]
+                      </code>
+                    </div>
+
+                    <ul class="space-y-2 text-xs text-gray-300 font-mono">
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p4_deepdive_b1"><strong>Audio Spatialisé & DoA 360° :</strong> Matrice Seeed reSpeaker avec estimation de direction d'arrivée, asservissant le cou 2-DoF vers l'interlocuteur.</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p4_deepdive_b2"><strong>Vision Active Binoculaire :</strong> MediaPipe Face Mesh guidant le regard sans vis EyeMech piloté via PCA9685 I2C (Raspberry Pi 5).</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <span class="text-sky-400 mt-0.5">▹</span>
+                        <span data-i18n="p4_deepdive_b3"><strong>Pipeline IA 100% Hors-Ligne :</strong> Silero VAD → faster-whisper → Ollama LLaMA 3.2 → Piper TTS et servomoteur de mâchoire.</span>
+                      </li>
+                    </ul>
+
+                    <div class="p-3 rounded-lg bg-black/60 border border-sky-500/15 text-[11px] font-mono text-gray-400 flex items-center gap-2">
+                      <span class="text-sky-400">ℹ</span>
+                      <span data-i18n="p4_integrity">Note d'intégrité : Fichiers STL/STEP des mécanismes articulés et scripts d'inférence locale Ollama disponibles sur demande.</span>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+
+        <!-- SECTION 3: EXPERIENCES -->
+        <section id="experiences" class="scroll-mt-20 space-y-8">
+          <div class="flex items-center justify-between pb-4 border-b border-sky-500/15">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" data-i18n="exp_title">Expériences en Recherche & Industrie</h3>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+
+            <!-- EXP 1: CiTIUS -->
+            <div class="experience-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-7 space-y-4 hover:border-sky-500/30 transition-all">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                <div>
+                  <h4 class="font-display font-bold text-lg sm:text-xl text-white" data-i18n="exp1_role">
+                    Assistant de Recherche en Robotique et IA (Stage R&D)
+                  </h4>
+                  <div class="text-sky-400 font-mono text-xs mt-0.5" data-i18n="exp1_context">
+                    CiTIUS : Universidade de Santiago de Compostela, Espagne
+                  </div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-white/5 border border-sky-500/15 text-gray-300" data-i18n="exp1_dates">
+                    Juin 2026 - Sept. 2026 • 16 sem.
+                  </span>
+                </div>
+              </div>
+
+              <p class="text-gray-300 text-sm leading-relaxed" data-i18n="exp1_desc">
+                Projet européen <strong>Interreg Sudoe ROBOTA-SUDOE</strong> : manipulation coopérative d'objets avec manipulateur mobile (KAIROS+) et main anthropomorphe (Tesollo 20-DoF).
+              </p>
+
+              <ul class="space-y-2 text-xs text-gray-300 font-mono">
+                <li class="flex items-start gap-2">
+                  <span class="text-sky-400 mt-0.5">▹</span>
+                  <span data-i18n="exp1_b1">Driver Python natif ROS 2 Jazzy pour châssis KAIROS+ (machine d'état CiA 402, boucle déterministe 50 Hz).</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-sky-400 mt-0.5">▹</span>
+                  <span data-i18n="exp1_b2">Instrumentation tactile 3D (Xela uSkin) et d'effort 6 axes (HEX-E) pour préhension adaptative d'objets souples et charges de 1,9 kg.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-sky-400 mt-0.5">▹</span>
+                  <span data-i18n="exp1_b3">Conception d'un Curriculum Learning DRL (PPO) sous Gazebo Harmonic, validé à plus de 95% de succès.</span>
+                </li>
+              </ul>
+
+              <!-- CiTIUS Team, Lab & Hardware Bench Thumbnails -->
+              <div class="grid grid-cols-3 gap-3 pt-2">
+                <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/equipe_citius.webp" data-img-title="Équipe ROBOTA-SUDOE au centre de recherche CiTIUS (Saint-Jacques-de-Compostelle)">
+                  <img src="assets/media/equipe_citius.webp" loading="lazy" decoding="async" alt="Équipe ROBOTA-SUDOE au CiTIUS" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                  <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-sky-300 truncate">Équipe CiTIUS</div>
+                </div>
+                <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/laboratoire_robotique.webp" data-img-title="Laboratoire de robotique collaborative du CiTIUS">
+                  <img src="assets/media/laboratoire_robotique.webp" loading="lazy" decoding="async" alt="Laboratoire robotique CiTIUS" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                  <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-sky-300 truncate">Labo Robotique</div>
+                </div>
+                <div class="image-modal-trigger group/thumb relative rounded-lg overflow-hidden border border-sky-500/15 aspect-video bg-black/60 cursor-pointer hover:border-sky-400/50 transition-all" data-img-src="assets/media/tesollo_xela_setup.webp" data-img-title="Poste d'intégration matérielle : Tesollo DG-5F, capteurs Xela uSkin 3D et bras Franka">
+                  <img src="assets/media/tesollo_xela_setup.webp" loading="lazy" decoding="async" alt="Poste Tesollo DG-5F et Xela 3D" class="w-full h-full object-cover group-hover/thumb:scale-105 transition-transform duration-300">
+                  <div class="absolute bottom-0 inset-x-0 bg-black/80 px-1.5 py-0.5 text-[9px] font-mono text-sky-300 truncate">Banc Tesollo + Xela</div>
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <a href="assets/docs/Rapport_Stage_CiTIUS_Kamil_Benmadi.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-sky-500/10 border border-sky-500/30 hover:border-sky-400 hover:bg-sky-500/20 text-sky-300 font-mono text-xs transition-all">
+                  <svg class="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                  <span data-i18n="exp1_report_btn">Consulter le rapport de stage CiTIUS (PDF, 63 p.)</span>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- SECTION 4: TECHNICAL STACK & TOOLS -->
+        <section id="stack" class="scroll-mt-20 space-y-8">
+          <div class="flex items-center justify-between pb-4 border-b border-sky-500/15">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" data-i18n="stack_title">Stack Technique & Compétences</h3>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+            <!-- Card 1: Robotics Middleware -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 font-mono text-xs font-bold">
+                  ROS
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat1">Robotique Middleware & Contrôle</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Navigation, Motion Planning & Simulation</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">ROS 2 Humble / Jazzy</span>
+                <span class="tool-badge">MoveIt 2</span>
+                <span class="tool-badge">Nav2</span>
+                <span class="tool-badge">ros2_control</span>
+                <span class="tool-badge">Gazebo Harmonic</span>
+                <span class="tool-badge">Ignition Gazebo</span>
+                <span class="tool-badge">OMPL</span>
+                <span class="tool-badge">URDF / Xacro</span>
+                <span class="tool-badge">Kinematics DH</span>
+              </div>
+            </div>
+
+            <!-- Card 2: Programming Languages -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 font-mono text-xs font-bold">
+                  &lt;/&gt;
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat2">Langages de Programmation</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Code bas-niveau, scripting & POO</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">Python 3 (NumPy/SciPy)</span>
+                <span class="tool-badge">C++17 / C++20</span>
+                <span class="tool-badge">C (Embarqué)</span>
+                <span class="tool-badge">Bash Scripting</span>
+                <span class="tool-badge">MATLAB / Simulink</span>
+                <span class="tool-badge">SQL</span>
+              </div>
+            </div>
+
+            <!-- Card 3: AI & Computer Vision -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 font-mono text-xs font-bold">
+                  AI
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat3">Perception, Vision & IA</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Deep RL, Segmentation, CNNs & Vision 3D</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">PyTorch</span>
+                <span class="tool-badge">Gymnasium / DRL</span>
+                <span class="tool-badge">PPO (Proximal Policy)</span>
+                <span class="tool-badge">OpenCV</span>
+                <span class="tool-badge">U-Net (Segmentation)</span>
+                <span class="tool-badge">ResNet18</span>
+                <span class="tool-badge">MediaPipe</span>
+                <span class="tool-badge">Ollama / Whisper</span>
+              </div>
+            </div>
+
+            <!-- Card 4: Industrial Hardware & Sensors -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 font-mono text-xs font-bold">
+                  HW
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat4">Matériel Industriel & Capteurs</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Bus CAN, Télémétrie 3D & Actionneurs</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">SocketCAN / slcan</span>
+                <span class="tool-badge">CANopen CiA 402</span>
+                <span class="tool-badge">Xela uSkin (Tactile 3D)</span>
+                <span class="tool-badge">OnRobot HEX-E (6-Axes)</span>
+                <span class="tool-badge">LiDAR SICK TiM5xx</span>
+                <span class="tool-badge">VectorNav VN-100 (IMU)</span>
+                <span class="tool-badge">Intel RealSense D435</span>
+                <span class="tool-badge">UART RTS/CTS (3 Mbps)</span>
+              </div>
+            </div>
+
+            <!-- Card 5: CAD & Prototyping -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-orange-500/10 border border-orange-500/30 flex items-center justify-center text-orange-400 font-mono text-xs font-bold">
+                  3D
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat5">Simulation & Prototypage</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Gazebo, Modélisation 3D & Impression</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">SolidWorks</span>
+                <span class="tool-badge">Gazebo Harmonic</span>
+                <span class="tool-badge">RViz 2</span>
+                <span class="tool-badge">Blender 5.0</span>
+                <span class="tool-badge">Impression 3D (PLA/PETG)</span>
+              </div>
+            </div>
+
+            <!-- Card 6: DevOps & Linux -->
+            <div class="stack-category-card bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-5 space-y-3">
+              <div class="flex items-center gap-3">
+                <div class="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 font-mono text-xs font-bold">
+                  OS
+                </div>
+                <div>
+                  <h4 class="font-display font-semibold text-sm text-white" data-i18n="stack_cat6">Environnement & DevOps</h4>
+                  <div class="text-[11px] text-gray-500 font-mono">Systèmes temps-réel & Déploiement</div>
+                </div>
+              </div>
+              <div class="flex flex-wrap gap-1.5 pt-1">
+                <span class="tool-badge">Linux Ubuntu (22.04 / 24.04)</span>
+                <span class="tool-badge">Docker</span>
+                <span class="tool-badge">Git & GitHub</span>
+                <span class="tool-badge">CMake / Colcon</span>
+                <span class="tool-badge">Services systemd</span>
+                <span class="tool-badge">pytest / flake8</span>
+              </div>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- SECTION 5: EDUCATION & ACADEMICS -->
+        <section id="education" class="scroll-mt-20 space-y-8">
+          <div class="flex items-center justify-between pb-4 border-b border-sky-500/15">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" data-i18n="edu_title">Formation Académique & Enseignement</h3>
+            </div>
+          </div>
+
+          <div class="space-y-6">
+
+            <!-- School 1: SIGMA Clermont -->
+            <div class="bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-7 space-y-3">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <h4 class="font-display font-bold text-lg sm:text-xl text-white" data-i18n="edu1_title">
+                  Diplôme d'Ingénieur : Innovative Mechanisms and Robots (IMR)
+                </h4>
+                <span class="text-xs font-mono text-sky-400" data-i18n="edu1_dates">2024 - Présent</span>
+              </div>
+              <div class="text-gray-400 font-mono text-xs" data-i18n="edu1_school">
+                Clermont Auvergne INP • SIGMA Clermont (Formation dispensée en anglais)
+              </div>
+              <p class="text-gray-300 text-sm leading-relaxed" data-i18n="edu1_desc">
+                Filière d'excellence internationale axée sur la modélisation cinématique et dynamique avancée, la robotique de manipulation et mobile, la vision artificielle et le contrôle optimal des robots.
+              </p>
+            </div>
+
+            <!-- School 2: CPGE PSI Jacques Decour -->
+            <div class="bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-7 space-y-3">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1">
+                <h4 class="font-display font-bold text-lg sm:text-xl text-white" data-i18n="edu2_title">
+                  Classe Préparatoire aux Grandes Écoles (CPGE PSI)
+                </h4>
+                <span class="text-xs font-mono text-cyan-400" data-i18n="edu2_dates">2021 - 2024</span>
+              </div>
+              <div class="text-gray-400 font-mono text-xs" data-i18n="edu2_school">
+                Lycée Jacques Decour, Paris IX
+              </div>
+              <p class="text-gray-300 text-sm leading-relaxed" data-i18n="edu2_desc">
+                Formation intensive en mathématiques avancées, physique fondamentale, automatique continue/échantillonnée, mécanique des solides et sciences de l'ingénieur.
+              </p>
+            </div>
+
+            <!-- Dedicated Box: Engagement Pédagogique (Audit Fix B) -->
+            <div class="bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-7 space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="text-sky-400">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                </span>
+                <h4 class="font-display font-bold text-base text-white" data-i18n="edu_tutoring_title">
+                  Transmission Scientifique & Enseignement Particulier
+                </h4>
+              </div>
+              <p class="text-gray-400 text-xs font-mono" data-i18n="edu_tutoring_dates">
+                2024 - Présent • Mathématiques & Physique-Chimie
+              </p>
+              <p class="text-gray-300 text-sm leading-relaxed" data-i18n="edu_tutoring_desc">
+                Accompagnement pédagogique individualisé d'élèves de collège et lycée afin de développer leur rigueur méthodologique, leur intuition scientifique et leur autonomie face aux problèmes complexes.
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+
+        <!-- SECTION 6: CONTACT & COPY-TO-CLIPBOARD -->
+        <section id="contact" class="scroll-mt-20 space-y-8">
+          <div class="flex items-center justify-between pb-4 border-b border-sky-500/15">
+            <div>
+              <h3 class="font-display font-bold text-2xl sm:text-3xl text-white tracking-tight" data-i18n="contact_title">Entrer en Contact</h3>
+            </div>
+          </div>
+
+          <div class="bg-[#0a0f1d] border border-sky-500/15 rounded-2xl p-6 sm:p-8 space-y-6">
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed" data-i18n="contact_intro">
+              À la recherche de mon <strong>Projet de Fin d'Études (PFE) de 6 mois à partir de Mars 2027</strong> en laboratoire académique ou département R&D robotique/IA. Cliquez ci-dessous pour copier mes coordonnées ou téléchargez directement mes dossiers de candidature.
+            </p>
+
+            <!-- Copy-to-clipboard Interactive Grid -->
+            <div class="grid grid-cols-1 gap-4">
+
+              <!-- Copy Email Card -->
+              <button type="button" class="copy-card group text-left p-4 rounded-xl bg-black/60 border border-sky-500/15 hover:border-sky-500/50 hover:bg-sky-950/20 transition-all cursor-pointer relative" data-copy-value="kamil.benmadi@sigma-clermont.fr" data-copy-type="Email">
+                <div class="flex items-center justify-between mb-2">
+                  <span class="text-xs font-mono text-gray-400 flex items-center gap-1.5">
+                    <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                    Email Institutionnel
+                  </span>
+                  <span class="copy-badge text-[10px] font-mono px-2 py-0.5 rounded bg-white/5 text-gray-400 group-hover:text-sky-300 group-hover:bg-sky-500/20 transition-all" data-i18n="copy_click">
+                    Copier
+                  </span>
+                </div>
+                <div class="font-mono text-xs sm:text-sm text-white font-medium break-all">
+                  kamil.benmadi@sigma-clermont.fr
+                </div>
+              </button>
+
+            </div>
+
+            <!-- Download Direct Row -->
+            <div class="pt-4 border-t border-sky-500/15 flex flex-col sm:flex-row items-center justify-between gap-4">
+              <div class="text-xs font-mono text-gray-400 text-center sm:text-left" data-i18n="contact_footer_note">
+                Dossier de candidature PFE complet disponible sur demande.
+              </div>
+              <div class="flex items-center gap-3">
+                <a href="assets/cv/CV_Kamil_FR_LinkedIn.pdf" download="CV_Kamil_Benmadi_FR_PFE.pdf" class="px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-sky-500 hover:bg-sky-400 text-slate-950 shadow-md shadow-sky-500/20 transition-colors flex items-center gap-2">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span>Télécharger CV FR</span>
+                </a>
+                <a href="assets/cv/CV_Kamil_EN_LinkedIn.pdf" download="CV_Kamil_Benmadi_EN_PFE.pdf" class="px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-white/10 text-white hover:bg-white/20 transition-colors flex items-center gap-2">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  <span>Download EN Resume</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="pt-12 pb-6 border-t border-sky-500/15 text-center text-xs font-mono text-gray-500 space-y-2">
+          <p data-i18n="footer_copyright">© 2026 Kamil Benmadi • Portfolio d'Ingénierie Robotique & IA</p>
+          <p class="text-[11px] text-gray-600">Built with precision • Zero tracking • Hosted on static infrastructure</p>
+        </footer>
+
+      </main>
+    </div>
+  </div>
+
+
+  <!-- LIGHTBOX / VIDEO MODAL COMPONENT -->
+  <div id="video-modal" class="video-modal-backdrop fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-opacity duration-300">
+    <div class="video-modal-container relative w-full max-w-4xl bg-[#0c0c0c] border border-white/20 rounded-2xl overflow-hidden shadow-2xl scale-95 transition-transform duration-300">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-5 py-3.5 bg-black/60 border-b border-sky-500/15">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+          <span id="modal-video-title" class="font-mono text-xs sm:text-sm text-gray-200 truncate max-w-md sm:max-w-xl">
+            Démonstration Vidéo Robotique
+          </span>
+        </div>
+        <button type="button" id="modal-close-btn" class="p-1 rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer" aria-label="Fermer la vidéo">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Media Player / Image Display -->
+      <div class="relative aspect-video bg-black flex items-center justify-center">
+        <img id="modal-image-display" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" loading="lazy" decoding="async" alt="Agrandissement média" class="hidden w-full h-full object-contain">
+        <video id="modal-video-player" controls playsinline preload="none" class="w-full h-full object-contain">
+          Votre navigateur ne supporte pas la balise vidéo HTML5.
+        </video>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-2.5 bg-black/60 border-t border-sky-500/15 flex items-center justify-between text-[11px] font-mono text-gray-400">
+        <span data-i18n="modal_footer_caption">Média laboratoire R&D réel</span>
+        <span class="text-sky-400" data-i18n="modal_esc_hint">Esc pour fermer</span>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- TOAST NOTIFICATION COMPONENT (Clipboard Feedback) -->
+  <div id="toast" class="fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-900 border border-sky-500/40 text-slate-200 font-mono text-xs shadow-2xl translate-y-16 opacity-0 transition-all duration-300 pointer-events-none">
+    <svg class="w-4 h-4 text-sky-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+    <span id="toast-message">Copié dans le presse-papier !</span>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

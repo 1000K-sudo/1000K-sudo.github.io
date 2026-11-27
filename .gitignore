@@ -1,0 +1,6 @@
+node_modules/
+archive/
+.agents/
+assets/media/originals/
+*.zip
+.DS_Store

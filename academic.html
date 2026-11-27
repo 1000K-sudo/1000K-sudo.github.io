@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kamil Benmadi : Academic CV & Research Portfolio | Robotics & Embodied AI</title>
+  <meta name="description" content="Academic CV and Research Portfolio of Kamil Benmadi. Robotics & Embodied AI Engineer at SIGMA Clermont (IMR) & CiTIUS. Research in mobile loco-manipulation, real-time CANopen CiA 402, tactile telemetry, and deep reinforcement learning. Seeking 6-month Master Thesis / PFE (March 2027).">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kamil Benmadi : Academic CV &amp; Research Portfolio">
+  <meta property="og:description" content="Robotics &amp; Embodied AI: mobile loco-manipulation, real-time CiA 402 control, deep RL and tactile sensing. Available for a 6-month Master Thesis from March 2027.">
+  <meta property="og:image" content="assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="assets/og-cover.jpg">
+
+  <!-- Academic Typography: Newsreader (Serif), Inter (Sans), JetBrains Mono (Code/BibTeX) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Local Tailwind Engine -->
+  <script src="assets/tailwind.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            academic: {
+              50: '#f8fafc',
+              100: '#f1f5f9',
+              200: '#e2e8f0',
+              700: '#334155',
+              800: '#1e293b',
+              900: '#0f172a',
+              950: '#090d16',
+            },
+            primary: {
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+            },
+            amber: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+            display: ['Space Grotesk', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Academic Theme Specific Styles */
+    :root {
+      --academic-bg: #090d16;
+      --academic-surface: #0f172a;
+      --academic-card: #131d33;
+      --academic-border: rgba(148, 163, 184, 0.16);
+      --academic-text: #f1f5f9;
+      --academic-text-muted: #94a3b8;
+      --academic-accent: #38bdf8;
+    }
+
+    html.light {
+      --academic-bg: #fafaf9;
+      --academic-surface: #ffffff;
+      --academic-card: #f8fafc;
+      --academic-border: #e2e8f0;
+      --academic-text: #0f172a;
+      --academic-text-muted: #475569;
+      --academic-accent: #0284c7;
+    }
+
+    body {
+      background-color: var(--academic-bg);
+      color: var(--academic-text);
+      font-family: 'Inter', sans-serif;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .academic-header {
+      background-color: #0b101c;
+      border-bottom: 1px solid var(--academic-border);
+    }
+
+    .pub-card {
+      background: var(--academic-surface);
+      border: 1px solid var(--academic-border);
+      transition: all 0.2s ease;
+    }
+
+    .pub-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      transform: translateY(-1px);
+      box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Light Mode Overrides for Perfect Legibility */
+    html.light .academic-header {
+      background-color: rgba(255, 255, 255, 0.95) !important;
+      border-bottom-color: #e2e8f0 !important;
+    }
+
+    html.light aside[aria-label="Version Switcher"] {
+      background-color: rgba(248, 250, 252, 0.98) !important;
+      border-bottom-color: rgba(14, 165, 233, 0.3) !important;
+    }
+
+    html.light aside[aria-label="Version Switcher"] .text-slate-300,
+    html.light aside[aria-label="Version Switcher"] .text-slate-400 {
+      color: #334155 !important;
+    }
+
+    html.light .pub-card {
+      background: #ffffff !important;
+      border-color: #e2e8f0 !important;
+      color: #0f172a !important;
+      box-shadow: 0 4px 15px -3px rgba(0, 0, 0, 0.06);
+    }
+
+    html.light h1,
+    html.light h2,
+    html.light h3,
+    html.light .font-serif.text-white {
+      color: #0f172a !important;
+    }
+
+    html.light .academic-header a {
+      color: #334155 !important;
+    }
+
+    html.light .academic-header a:hover {
+      color: #0284c7 !important;
+    }
+
+    html.light .academic-header a.font-serif {
+      color: #0f172a !important;
+    }
+
+    html.light p,
+    html.light li {
+      color: #334155;
+    }
+
+    html.light .text-slate-300 {
+      color: #334155 !important;
+    }
+
+    html.light .text-slate-400 {
+      color: #475569 !important;
+    }
+
+    html.light .text-slate-500 {
+      color: #64748b !important;
+    }
+
+    html.light .bg-slate-900\/60,
+    html.light .bg-slate-900\/70,
+    html.light .bg-slate-900\/80 {
+      background-color: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+    }
+
+    html.light .bg-sky-950\/40,
+    html.light .bg-sky-950\/70,
+    html.light .bg-sky-950\/80 {
+      background-color: #e0f2fe !important;
+      border-color: #7dd3fc !important;
+      color: #0369a1 !important;
+    }
+
+    html.light .text-sky-200,
+    html.light .text-sky-300 {
+      color: #0284c7 !important;
+    }
+
+    html.light .border-slate-800,
+    html.light .border-slate-700,
+    html.light .border-slate-700\/50,
+    html.light .border-slate-700\/60 {
+      border-color: #e2e8f0 !important;
+    }
+
+    html.light .bg-\[\#0f172a\] {
+      background-color: #ffffff !important;
+      border-color: #e2e8f0 !important;
+    }
+
+    html.light #theme-toggle {
+      background-color: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+
+    html.light .bg-slate-950\/70 {
+      background-color: #f8fafc !important;
+      border-color: #e2e8f0 !important;
+    }
+
+    html.light .bg-slate-800 {
+      background-color: #e2e8f0 !important;
+      color: #334155 !important;
+    }
+
+    html.light .bg-purple-950\/40 {
+      background-color: #f3e8ff !important;
+      border-color: #d8b4fe !important;
+    }
+
+    html.light .text-purple-300 {
+      color: #7e22ce !important;
+    }
+
+    html.light .bg-emerald-950\/70 {
+      background-color: #d1fae5 !important;
+      border-color: #6ee7b7 !important;
+    }
+
+    html.light .text-emerald-300 {
+      color: #047857 !important;
+    }
+
+    html.light .bg-amber-950\/70 {
+      background-color: #fef3c7 !important;
+      border-color: #fcd34d !important;
+    }
+
+    html.light .text-amber-300 {
+      color: #b45309 !important;
+    }
+
+    html.light a.bg-sky-600\/90 {
+      background-color: #0284c7 !important;
+      color: #ffffff !important;
+    }
+
+    html.light .academic-btn {
+      background: #f1f5f9;
+      border-color: #cbd5e1;
+      color: #1e293b;
+    }
+
+    html.light .academic-btn:hover {
+      background: #e0f2fe;
+      border-color: #38bdf8;
+      color: #0284c7;
+    }
+
+    html.light .academic-btn.primary {
+      background: #2563eb;
+      color: #ffffff !important;
+      border-color: #2563eb;
+    }
+
+    html.light .academic-btn.primary:hover {
+      background: #1d4ed8;
+      color: #ffffff !important;
+    }
+
+    html.light .bibtex-box {
+      background: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+
+    html.light .bibtex-box pre {
+      background-color: #f8fafc !important;
+      color: #0f172a !important;
+    }
+
+    html.light .bibtex-box span.text-white {
+      color: #0f172a !important;
+    }
+
+    html.light footer {
+      border-top-color: #e2e8f0 !important;
+      color: #64748b !important;
+    }
+
+    .academic-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 500;
+      border-radius: 6px;
+      border: 1px solid var(--academic-border);
+      background: rgba(148, 163, 184, 0.08);
+      color: var(--academic-text);
+      text-decoration: none;
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+
+    .academic-btn:hover {
+      background: rgba(56, 189, 248, 0.15);
+      border-color: rgba(56, 189, 248, 0.5);
+      color: #38bdf8;
+    }
+
+    .academic-btn.primary {
+      background: #2563eb;
+      color: #ffffff;
+      border-color: #2563eb;
+    }
+
+    .academic-btn.primary:hover {
+      background: #1d4ed8;
+      border-color: #1d4ed8;
+      color: #ffffff;
+    }
+
+    /* Modal for BibTeX */
+    .bibtex-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .bibtex-modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .bibtex-box {
+      width: 92%;
+      max-width: 680px;
+      background: var(--academic-surface);
+      border: 1px solid var(--academic-border);
+      border-radius: 14px;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+      overflow: hidden;
+    }
+
+    /* Video Lightbox Modal */
+    .video-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(12px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease;
+    }
+
+    .video-modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* Toast */
+    .toast-pill {
+      transform: translateY(100px);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .toast-pill.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+<body class="selection:bg-sky-500/30 selection:text-sky-200 antialiased min-h-screen flex flex-col justify-between">
+
+  <!-- ==========================================
+       TOP DUAL-VERSION COMPARISON DOCK
+       ========================================== -->
+  <aside aria-label="Version Switcher" class="sticky top-0 z-50 bg-[#070b14]/95 backdrop-blur-md border-b border-sky-500/25 px-4 py-2.5 text-xs font-mono shadow-xl">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-2 sm:gap-3">
+      <!-- Left: Research Metadata -->
+      <div class="hidden sm:flex items-center gap-3 text-slate-300">
+        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-md bg-sky-950/80 border border-sky-500/40 text-sky-300 text-[11px] font-semibold">
+          <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+          <span>HUGO ACADEMIC THEME // RESEARCH CV</span>
+        </span>
+        <span class="hidden xl:inline text-slate-400 text-[11px]">
+          LAB CiTIUS • UNIV. SANTIAGO DE COMPOSTELA // SIGMA CLERMONT (IMR)
+        </span>
+      </div>
+
+      <!-- Center: Persistent Dual-Version Switcher -->
+      <div class="flex items-center bg-[#0f172a] p-1 rounded-xl border border-sky-500/30 shadow-inner">
+        <a href="index.html" class="px-3.5 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/10 flex items-center gap-2 transition-all text-xs" title="Basculer vers Version 1 : Démonstrations R&D & Ingénierie">
+          <svg class="w-3.5 h-3.5 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          <span>V1 • R&D Robotique</span>
+        </a>
+        <a href="academic.html" class="px-3.5 py-1.5 rounded-lg bg-sky-600 text-white font-semibold flex items-center gap-2 shadow-md transition-all text-xs" title="Version 2 Active : Academic CV & Publications">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+          <span>V2 • Academic CV</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+        </a>
+      </div>
+
+      <!-- Right: Light/Dark & PFE Target -->
+      <div class="flex items-center gap-2">
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-[11px] text-amber-300 bg-amber-950/70 border border-amber-500/40 px-2.5 py-0.5 rounded-md font-mono">
+          <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+          <span>PFE Recherche (Mars 2027)</span>
+        </span>
+        <!-- Theme Toggle -->
+        <button type="button" id="theme-toggle" class="px-2.5 py-1 text-xs font-mono rounded-lg border border-white/20 bg-white/5 text-slate-200 hover:border-sky-400 transition-all" aria-label="Toggle theme">
+          <span id="theme-toggle-icon">☀️ Light</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================
+       ACADEMIC NAVBAR
+       ========================================== -->
+  <nav class="academic-header bg-[#0b101c]/80 backdrop-blur-md static lg:sticky lg:top-[53px] z-40 px-4 py-3.5 transition-colors">
+    <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <a href="#about" class="font-serif text-lg font-bold tracking-tight text-white hover:text-sky-400 transition-colors">
+          Kamil Benmadi
+        </a>
+        <span class="text-xs font-mono text-slate-500 hidden sm:inline">| Master Thesis Candidate</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 sm:gap-5 text-xs font-mono text-slate-300">
+        <a href="#about" class="hover:text-sky-400 transition-colors">About</a>
+        <a href="#papers" class="hover:text-sky-400 transition-colors">Publications</a>
+        <a href="#toolkit" class="hover:text-sky-400 transition-colors">Toolkit</a>
+        <a href="#experience" class="hover:text-sky-400 transition-colors">Experience</a>
+        <a href="#education" class="hover:text-sky-400 transition-colors">Education</a>
+        <a href="#contact" class="px-3 py-1 rounded-md bg-sky-600/90 text-white font-medium hover:bg-sky-500 transition-all">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       MAIN CONTENT CONTAINER
+       ========================================== -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-16 flex-grow">
+
+    <!-- 1. ACADEMIC BIOGRAPHY & PROFILE BLOCK -->
+    <section id="about" class="grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-start pt-4">
+      
+      <!-- Author Sidebar Card (Hugo Academic Style) -->
+      <div class="md:col-span-4 pub-card rounded-2xl p-6 text-center shadow-lg">
+        <div class="relative w-40 h-40 mx-auto rounded-full overflow-hidden border-2 border-sky-500/30 shadow-xl mb-5">
+          <img src="assets/kamil.webp" alt="Kamil Benmadi" loading="eager" decoding="async" class="w-full h-full object-cover">
+        </div>
+
+        <h1 class="font-serif text-2xl font-bold text-white tracking-tight">Kamil Benmadi</h1>
+        <p class="text-sky-400 font-mono text-xs mt-1.5 font-medium">Graduate Robotics & AI Researcher</p>
+        
+        <div class="text-xs text-slate-400 mt-2 space-y-1">
+          <p>🏛️ <strong>SIGMA Clermont</strong> (IMR Track)</p>
+          <p>🔬 <strong>CiTIUS</strong> (USC Robotics Lab)</p>
+          <p class="text-[11px] font-mono text-slate-500 pt-1">Paris / Clermont-Ferrand • International Mobility</p>
+        </div>
+
+        <!-- Academic & Social Badges -->
+        <div class="flex items-center justify-center gap-2 mt-5 pt-4 border-t border-slate-700/50">
+          <a href="mailto:kamil.benmadi@sigma-clermont.fr" class="academic-btn" title="Email" aria-label="Email">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <span>Email</span>
+          </a>
+          <a href="https://github.com/1000K-sudo" target="_blank" rel="noopener noreferrer" class="academic-btn" title="GitHub" aria-label="GitHub">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            <span>GitHub</span>
+          </a>
+          <a href="https://www.linkedin.com/in/kamilb-/" target="_blank" rel="noopener noreferrer" class="academic-btn" title="LinkedIn" aria-label="LinkedIn">
+            <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+
+        <!-- Research CV Downloads -->
+        <div class="mt-4 pt-4 border-t border-slate-700/50 space-y-2">
+          <a href="assets/cv/CV_Kamil_EN_LinkedIn.pdf" download="CV_Kamil_Benmadi_Academic_EN.pdf" class="academic-btn primary w-full justify-center py-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <span>Download Resume (EN • Research)</span>
+          </a>
+          <a href="assets/cv/CV_Kamil_FR_LinkedIn.pdf" download="CV_Kamil_Benmadi_Recherche_FR.pdf" class="academic-btn w-full justify-center py-2">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+            <span>Curriculum Vitae (FR • PFE)</span>
+          </a>
+        </div>
+
+        <!-- Research Keywords -->
+        <div class="mt-5 text-left text-xs">
+          <p class="font-mono text-[11px] text-slate-400 font-semibold uppercase tracking-wider mb-2">Research Interests</p>
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2 py-0.5 rounded bg-sky-950/70 border border-sky-500/30 text-sky-300 font-mono text-[10px]">Mobile Loco-Manipulation</span>
+            <span class="px-2 py-0.5 rounded bg-sky-950/70 border border-sky-500/30 text-sky-300 font-mono text-[10px]">Deep RL (PPO)</span>
+            <span class="px-2 py-0.5 rounded bg-sky-950/70 border border-sky-500/30 text-sky-300 font-mono text-[10px]">CANopen CiA 402</span>
+            <span class="px-2 py-0.5 rounded bg-sky-950/70 border border-sky-500/30 text-sky-300 font-mono text-[10px]">3D Tactile Telemetry</span>
+            <span class="px-2 py-0.5 rounded bg-sky-950/70 border border-sky-500/30 text-sky-300 font-mono text-[10px]">MoveIt 2 & OMPL</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Research Mission & Narrative -->
+      <div class="md:col-span-8 space-y-6">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Research Mission & Profile</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white tracking-tight mt-1">
+            Bridging Deterministic Real-Time Control & Embodied Intelligence
+          </h2>
+        </div>
+
+        <div class="prose text-slate-300 leading-relaxed text-sm sm:text-base space-y-3 font-normal">
+          <p>
+            Graduate engineering student at <strong>SIGMA Clermont</strong> (English-taught <em>IMR</em> track, ex-CPGE PSI Paris). Research focused on deterministic real-time control, mobile loco-manipulation, and tactile Deep Reinforcement Learning.
+          </p>
+          <p>
+            During my research fellowship at <strong>CiTIUS</strong> (European Interreg <em>ROBOTA-SUDOE</em>), I reverse-engineered the low-level motor architecture of the heavy <strong>Robotnik KAIROS+</strong> manipulator (CiA 402 FSM at 50 Hz over SocketCAN), resolved a vendor kinematic bug, and trained adaptive grasping policies (> 95% success) on compliant bodies and 1.9 kg payloads.
+          </p>
+        </div>
+
+        <!-- Academic Objective Callout -->
+        <div class="p-4 rounded-xl bg-sky-950/40 border border-sky-500/30 flex items-start gap-3.5">
+          <div class="text-sky-400 mt-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="text-xs font-mono font-bold text-sky-200 uppercase tracking-wide">6-Month Master's Thesis / Final-Year R&D Internship (PFE)</h3>
+            <p class="text-xs text-slate-300 mt-1">
+              Available starting <strong>March 2027</strong> for a 6-month research internship in academic research laboratories or industrial R&D divisions specialized in Autonomous Systems, Mobile Manipulation, Embodied AI, or Tactile Robotic Learning.
+            </p>
+          </div>
+        </div>
+
+        <!-- Quick Numerical Scientific Metrics Grid -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2">
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-700/60 text-center">
+            <div class="font-display text-xl font-bold text-sky-400">> 95%</div>
+            <div class="text-[11px] font-mono text-slate-400 mt-0.5">DRL Success (PPO)</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-700/60 text-center">
+            <div class="font-display text-xl font-bold text-amber-400">500 Hz</div>
+            <div class="text-[11px] font-mono text-slate-400 mt-0.5">3D Tactile Telemetry</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-700/60 text-center">
+            <div class="font-display text-xl font-bold text-sky-400">50 Hz</div>
+            <div class="text-[11px] font-mono text-slate-400 mt-0.5">CiA 402 Bus Loop</div>
+          </div>
+          <div class="p-3 rounded-xl bg-slate-900/60 border border-slate-700/60 text-center">
+            <div class="font-display text-xl font-bold text-emerald-400">0.88</div>
+            <div class="text-[11px] font-mono text-slate-400 mt-0.5">U-Net Dice Score</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FEATURED PUBLICATIONS & TECHNICAL REPORTS SECTION -->
+    <section id="papers" class="space-y-6 pt-6 scroll-mt-24">
+      <div class="flex items-end justify-between border-b border-slate-800 pb-3">
+        <div>
+          <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Research Output</span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">Featured Publications & Technical Reports</h2>
+        </div>
+        <span class="text-xs font-mono text-slate-500">Peer-Reviewed / Lab Dissemination</span>
+      </div>
+
+      <div class="space-y-6">
+
+        <!-- PAPER 1: CiA 402 & KAIROS+ Mobile Manipulation -->
+        <article class="pub-card rounded-xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-sky-950/70 border border-sky-500/30 text-sky-300 font-semibold">
+              TECHNICAL REPORT & SYSTEM ARCHITECTURE
+            </span>
+            <span class="text-xs font-mono text-slate-400">CiTIUS • Universidade de Santiago de Compostela, 2026</span>
+          </div>
+
+          <div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white hover:text-sky-300 transition-colors">
+              Deterministic CANopen CiA 402 Real-Time Control & Multi-LiDAR Perception for Heavy Omnidirectional Mobile Loco-Manipulation
+            </h3>
+            <p class="text-xs font-mono text-slate-400 mt-1.5">
+              <span class="text-sky-300 font-semibold">Kamil Benmadi</span>, CiTIUS Robotics Research Team (Interreg ROBOTA-SUDOE)
+            </p>
+          </div>
+
+          <!-- Abstract Accordion -->
+          <div class="text-xs text-slate-300 leading-relaxed bg-slate-900/60 border border-slate-800 p-3.5 rounded-lg">
+            <strong class="font-mono text-[11px] text-sky-400 block mb-1">ABSTRACT:</strong>
+            Deterministic motor control layer and autonomous navigation for the Robotnik KAIROS+ mobile manipulator (UR5e + Mecanum base) under ROS 2 Jazzy. A native Python SocketCAN driver executes a 50 Hz CiA 402 state machine synchronized by CAN SYNC frames across 4 AMC drives. Features a 200 ms watchdog failsafe, patches a vendor kinematic division-by-zero anomaly in Gazebo Harmonic, and unifies dual SICK TiM5xx LiDARs via TCP Ethernet for mapless Nav2 trajectory execution.
+          </div>
+
+          <!-- Action Links & Verification Badges -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="assets/docs/Rapport_Stage_CiTIUS_Kamil_Benmadi.pdf" target="_blank" class="academic-btn primary">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <span>CiTIUS Report (PDF)</span>
+              </a>
+              <button type="button" class="academic-btn bibtex-trigger" data-bibtex="kairos2026">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+                <span>Cite (BibTeX)</span>
+              </button>
+              <button type="button" class="academic-btn video-trigger" data-video-webm="assets/media/video_1_Navigation_x2.webm" data-video-mp4="assets/media/video_1_Navigation_x2.mp4" data-title="KAIROS+ Autonomous Navigation & Obstacle Avoidance (CiTIUS)">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video Demo (< 1 MB)</span>
+              </button>
+              <button type="button" class="academic-btn video-trigger" data-video-webm="assets/media/eval_kairos_rl.webm" data-video-mp4="assets/media/eval_kairos_rl.mp4" data-title="Robotnik KAIROS+ : DRL Policy Evaluation in Gazebo Harmonic (CiTIUS)">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>DRL Eval Gazebo</span>
+              </button>
+              <button type="button" class="academic-btn video-trigger" data-video-webm="assets/media/kairos_navigation_mosaique.webm" data-video-mp4="assets/media/kairos_navigation_mosaique.mp4" data-title="Robotnik KAIROS+ : 4-View Sim-to-Real Mosaic (Gazebo, RViz2, Lab, Lidar)">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>4-View Sim-to-Real Mosaic</span>
+              </button>
+              <a href="https://github.com/1000K-sudo" target="_blank" rel="noopener noreferrer" class="academic-btn">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+                <span>ROS 2 Bag / Driver</span>
+              </a>
+            </div>
+
+            <!-- Subject Tags -->
+            <div class="flex items-center gap-1.5 font-mono text-[10px] text-slate-400">
+              <span class="px-2 py-0.5 rounded bg-slate-800">ROS 2 Jazzy</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">SocketCAN</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">CiA 402</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PAPER 2: DRL Grasping & 3D Tactile -->
+        <article class="pub-card rounded-xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-sky-950/70 border border-sky-500/30 text-sky-300 font-semibold">
+              RESEARCH PREPRINT & EXPERIMENTAL VALIDATION
+            </span>
+            <span class="text-xs font-mono text-slate-400">CiTIUS Robotics Lab • Embodied AI Series, 2026</span>
+          </div>
+
+          <div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white hover:text-sky-300 transition-colors">
+              Curriculum Deep Reinforcement Learning for Adaptive Dexterous Grasping with High-Frequency 3D Tactile Feedback
+            </h3>
+            <p class="text-xs font-mono text-slate-400 mt-1.5">
+              <span class="text-sky-300 font-semibold">Kamil Benmadi</span>, CiTIUS Robotics Research Team
+            </p>
+          </div>
+
+          <!-- Abstract Accordion -->
+          <div class="text-xs text-slate-300 leading-relaxed bg-slate-900/60 border border-slate-800 p-3.5 rounded-lg">
+            <strong class="font-mono text-[11px] text-sky-400 block mb-1">ABSTRACT:</strong>
+            End-to-end framework for dexterous grasping of non-rigid compliant bodies (vinyl doll) and heavy payloads (1.9 kg rigid case) using an anthropomorphic 20-DoF Tesollo hand and UR5e arm. The architecture couples 4x Xela uSkin 3D magnetic tactile arrays (500 Hz UART with RTS/CTS flow control) with an OnRobot HEX-E 6-axis force/torque sensor (100 Hz, 18.6 N gravity plateau, 22.96 N dynamic peak). A 4-stage PPO curriculum in headless Gazebo Harmonic accelerates training from 20h down to 8h42 with a validated > 95% task success rate.
+          </div>
+
+          <!-- Real Force Telemetry Callout -->
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center bg-slate-950/70 border border-slate-800 p-3 rounded-lg">
+            <div class="sm:col-span-8 text-[11px] font-mono text-slate-300 space-y-1">
+              <div class="text-sky-400 font-semibold uppercase tracking-wider text-[10px]">Real 6-Axis Force Telemetry : 1.9 kg Briefcase Lift</div>
+              <div>Norm ||F|| reaches <strong>18.6 N</strong> (<em>m·g</em> load) with a dynamic peak at <strong>22.96 N</strong>, validating rigid grasp with zero slip and continuous joint load monitoring.</div>
+            </div>
+            <button type="button" class="image-trigger sm:col-span-4 rounded overflow-hidden border border-slate-700/60 bg-black cursor-pointer group relative block w-full text-left" data-img-src="assets/media/figure_capteur_efforts_mallette_1900g_norme.webp" data-title="Real 6-Axis Force Telemetry : 1.9 kg Briefcase Lift (OnRobot HEX-E)">
+              <img src="assets/media/figure_capteur_efforts_mallette_1900g_norme.webp" loading="lazy" decoding="async" alt="Force telemetry curve 1.9 kg briefcase lift" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-300">
+              <span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-black/80 text-[9px] font-mono text-sky-300 border border-sky-500/30 opacity-90 group-hover:opacity-100">Zoom ↗</span>
+            </button>
+          </div>
+
+          <!-- Real PPO convergence (TensorBoard) -->
+          <div class="grid grid-cols-1 sm:grid-cols-12 gap-3 items-center bg-slate-950/70 border border-slate-800 p-3 rounded-lg">
+            <div class="sm:col-span-5 text-[11px] font-mono text-slate-300 space-y-1">
+              <div class="text-sky-400 font-semibold uppercase tracking-wider text-[10px]">PPO Convergence : Level 0 Reach (4M steps)</div>
+              <div>Mean reward <strong>-360 → +95</strong>, episode length <strong>400 → ~115</strong> steps. Raw TensorBoard curves, EMA 0.6.</div>
+            </div>
+            <button type="button" class="image-trigger sm:col-span-7 rounded overflow-hidden border border-slate-700/60 bg-white cursor-pointer group relative block w-full text-left" data-img-src="assets/media/rl_level0_metrics.webp" data-title="TensorBoard : fps, ep_len_mean, ep_rew_mean (PPO Level 0 Reach, 4M steps)">
+              <img src="assets/media/rl_level0_metrics.webp" loading="lazy" decoding="async" alt="TensorBoard PPO level 0 curves" class="w-full h-auto">
+              <span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded bg-black/80 text-[9px] font-mono text-sky-300 border border-sky-500/30">Zoom ↗</span>
+            </button>
+          </div>
+
+          <!-- Action Links & Verification Badges -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="assets/docs/Rapport_Stage_CiTIUS_Kamil_Benmadi.pdf" target="_blank" class="academic-btn primary">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <span>CiTIUS Report (PDF)</span>
+              </a>
+              <button type="button" class="academic-btn bibtex-trigger" data-bibtex="drl2026">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+                <span>Cite (BibTeX)</span>
+              </button>
+              <button type="button" class="academic-btn video-trigger" data-video-webm="assets/media/doll_manipulation_x2.webm" data-video-mp4="assets/media/doll_manipulation_x2.mp4" data-title="Adaptive Dexterous Manipulation of Compliant Vinyl Body (Tesollo 20-DoF & UR5e)">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video 1: Soft Manipulation</span>
+              </button>
+              <button type="button" class="academic-btn video-trigger" data-video-webm="assets/media/mallette_manipulation_x2.webm" data-video-mp4="assets/media/mallette_manipulation_x2.mp4" data-title="Heavy Payload 1.9 kg Retention with 3D Tactile Feedback (CiTIUS)">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                <span>Video 2: 1.9 kg Payload</span>
+              </button>
+            </div>
+
+            <!-- Subject Tags -->
+            <div class="flex items-center gap-1.5 font-mono text-[10px] text-slate-400">
+              <span class="px-2 py-0.5 rounded bg-slate-800">PyTorch PPO</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">Xela 3D</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">Gazebo Harmonic</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- PAPER 3: Remain SUDOE Surface Inspection -->
+        <article class="pub-card rounded-xl p-5 sm:p-6 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-sky-950/70 border border-sky-500/30 text-sky-300 font-semibold">
+              R&D RESEARCH REPORT
+            </span>
+            <span class="text-xs font-mono text-slate-400">European SUDOE Programme, 2025</span>
+          </div>
+
+          <div>
+            <h3 class="font-serif text-xl sm:text-2xl font-bold text-white hover:text-sky-300 transition-colors">
+              Multi-Stage Deep Vision and Collision-Free Motion Planning for Automated Robotic Surface Inspection
+            </h3>
+            <p class="text-xs font-mono text-slate-400 mt-1.5">
+              <span class="text-sky-300 font-semibold">Kamil Benmadi</span>
+            </p>
+          </div>
+
+          <!-- Abstract Accordion -->
+          <div class="text-xs text-slate-300 leading-relaxed bg-slate-900/60 border border-slate-800 p-3.5 rounded-lg">
+            <strong class="font-mono text-[11px] text-sky-400 block mb-1">ABSTRACT:</strong>
+            Autonomous surface inspection workcell on a Universal Robots UR3e arm. A dual-stage deep vision pipeline pairs U-Net pixel-wise segmentation (Dice score: 0.88) with ResNet18 defect classification (94% accuracy). MoveIt 2 (OMPL RRT-Connect) generates 5 hemispherical collision-free quaternion poses with real-time bounding exclusion envelopes, achieving a 45-second cycle across 80% arm reachability.
+          </div>
+
+          <!-- Pipeline metrics callout -->
+          <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 text-center font-mono text-[11px] bg-slate-950/70 border border-slate-800 p-3 rounded-lg">
+            <div class="p-2 rounded bg-slate-900/70 border border-slate-700/60 text-slate-300">RealSense<br>D435</div>
+            <div class="p-2 rounded bg-slate-900/70 border border-slate-700/60 text-slate-300">OpenCV<br><span class="text-slate-500">preprocessing</span></div>
+            <div class="p-2 rounded bg-purple-950/40 border border-purple-500/40 text-slate-200">U-Net<br><span class="text-purple-300 font-bold">Dice 0.88</span></div>
+            <div class="p-2 rounded bg-purple-950/40 border border-purple-500/40 text-slate-200">ResNet18<br><span class="text-purple-300 font-bold">94 %</span></div>
+            <div class="p-2 rounded bg-slate-900/70 border border-slate-700/60 text-slate-300">MoveIt 2<br><span class="text-slate-500">5 poses</span></div>
+          </div>
+
+          <!-- Action Links -->
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <a href="assets/cv/CV_Kamil_FR_LinkedIn.pdf" target="_blank" class="academic-btn primary">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                <span>Rapport Technique</span>
+              </a>
+              <button type="button" class="academic-btn bibtex-trigger" data-bibtex="remain2025">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+                <span>Cite (BibTeX)</span>
+              </button>
+            </div>
+
+            <div class="flex items-center gap-1.5 font-mono text-[10px] text-slate-400">
+              <span class="px-2 py-0.5 rounded bg-slate-800">MoveIt 2</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">U-Net</span>
+              <span class="px-2 py-0.5 rounded bg-slate-800">ResNet18</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 3. RESEARCH EXPERIENCE & LABORATORIES -->
+    <section id="experience" class="space-y-6 pt-6 scroll-mt-24">
+      <div class="border-b border-slate-800 pb-3">
+        <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Laboratory Appointments</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">Research & Industrial Experience</h2>
+      </div>
+
+      <div class="space-y-5">
+        <!-- Exp 1: CiTIUS -->
+        <div class="pub-card rounded-xl p-5 sm:p-6 space-y-3">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h3 class="font-serif text-lg font-bold text-white">Research Assistant in Robotics & Embodied AI</h3>
+              <p class="text-xs font-mono text-sky-400">CiTIUS : Universidade de Santiago de Compostela, Spain</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-md text-xs font-mono bg-sky-950/70 border border-sky-500/30 text-sky-300">
+              June 2026 - Sept. 2026 • 16 weeks
+            </span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Integrated into the European Interreg <strong>ROBOTA-SUDOE</strong> project focused on collaborative mobile manipulation of non-rigid deformable objects with heavy omnidirectional robots (KAIROS+) and anthropomorphic 20-DoF hands (Tesollo).
+          </p>
+          <ul class="text-xs text-slate-300 space-y-1.5 list-disc list-inside">
+            <li>Reverse-engineering and authoring of the pure-Python ROS 2 Jazzy low-level driver for KAIROS+ (deterministic 50 Hz CiA 402 state machine).</li>
+            <li>High-frequency 3D tactile sensing (Xela uSkin) and 6-axis F/T sensing integration for compliant and heavy (1.9 kg) payload manipulation.</li>
+            <li>Design and convergence validation of a 4-tier Curriculum DRL agent (PPO) in headless Gazebo Harmonic (> 95% success rate).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EDUCATION & ACADEMIC CREDENTIALS -->
+    <section id="education" class="space-y-6 pt-6 scroll-mt-24">
+      <div class="border-b border-slate-800 pb-3">
+        <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Academic Background</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">Education & Qualifications</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="pub-card rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-sky-400 font-semibold">2024 - Present</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-emerald-950/70 border border-emerald-500/30 text-emerald-300">Master Equiv.</span>
+          </div>
+          <h3 class="font-serif text-base font-bold text-white">Diplôme d'Ingénieur : Innovative Mechanisms & Robotics (IMR)</h3>
+          <p class="text-xs text-slate-400">Clermont Auvergne INP • SIGMA Clermont (English-Taught Track)</p>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Advanced kinematic and dynamic modeling, mobile robotics, optimal control theory, computer vision, and industrial automation.
+          </p>
+        </div>
+
+        <div class="pub-card rounded-xl p-5 space-y-2.5">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-mono text-sky-400 font-semibold">2021 - 2024</span>
+            <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-800 text-slate-300">Intensive Preparatory</span>
+          </div>
+          <h3 class="font-serif text-base font-bold text-white">Classes Préparatoires aux Grandes Écoles (CPGE PSI)</h3>
+          <p class="text-xs text-slate-400">Lycée Jacques Decour, Paris IX</p>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            Rigorous foundations in advanced mathematics, physical mechanics, solid state physics, continuous & discrete automatic control.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SCIENTIFIC TOOLKIT & INSTRUMENTATION MATRIX -->
+    <section id="toolkit" class="space-y-6 pt-6 scroll-mt-24">
+      <div class="border-b border-slate-800 pb-3">
+        <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Technical Matrix</span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-tight mt-1">Research Instrumentation & Software Stack</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs">
+        <div class="pub-card rounded-xl p-4 space-y-2">
+          <div class="font-mono text-sky-400 font-bold uppercase tracking-wider text-[11px]">Middleware & Control</div>
+          <ul class="text-slate-300 space-y-1 font-mono text-[11px]">
+            <li>• ROS 2 (Jazzy / Humble)</li>
+            <li>• Linux SocketCAN & CiA 402</li>
+            <li>• Nav2 & Multi-LiDAR SLAM</li>
+            <li>• MoveIt 2 (OMPL RRT-Connect)</li>
+          </ul>
+        </div>
+        <div class="pub-card rounded-xl p-4 space-y-2">
+          <div class="font-mono text-sky-400 font-bold uppercase tracking-wider text-[11px]">Deep Learning & AI</div>
+          <ul class="text-slate-300 space-y-1 font-mono text-[11px]">
+            <li>• PyTorch (PPO Curriculum)</li>
+            <li>• Gymnasium & Gazebo Harmonic</li>
+            <li>• U-Net (Segmentation, Dice 0.88)</li>
+            <li>• ResNet18 & OpenCV Ingestion</li>
+          </ul>
+        </div>
+        <div class="pub-card rounded-xl p-4 space-y-2">
+          <div class="font-mono text-sky-400 font-bold uppercase tracking-wider text-[11px]">Hardware & Sensors</div>
+          <ul class="text-slate-300 space-y-1 font-mono text-[11px]">
+            <li>• Robotnik KAIROS+ (Mecanum)</li>
+            <li>• Universal Robots UR5e / UR3e</li>
+            <li>• Tesollo 20-DoF Anthropomorphic</li>
+            <li>• Xela uSkin 3D (500 Hz UART)</li>
+          </ul>
+        </div>
+        <div class="pub-card rounded-xl p-4 space-y-2">
+          <div class="font-mono text-sky-400 font-bold uppercase tracking-wider text-[11px]">Languages & Edge Tools</div>
+          <ul class="text-slate-300 space-y-1 font-mono text-[11px]">
+            <li>• Python (NumPy, SciPy, Matplotlib)</li>
+            <li>• C++ (Modern C++17)</li>
+            <li>• Gazebo Harmonic & RViz 2</li>
+            <li>• Ollama LLaMA 3.2 & Edge AI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT & PFE RESEARCH PROPOSALS -->
+    <section id="contact" class="pub-card rounded-2xl p-6 sm:p-8 space-y-4 text-center scroll-mt-24">
+      <span class="text-xs font-mono uppercase tracking-widest text-sky-400 font-semibold">Contact & Collaboration</span>
+      <h2 class="font-serif text-3xl font-bold text-white tracking-tight">Seeking Master Thesis / PFE (March 2027)</h2>
+      <p class="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
+        I am actively interviewing with academic laboratories and R&D divisions worldwide for my 6-month Master Thesis starting March 2027. If you have an opening in mobile loco-manipulation, dexterous grasping, or embodied reinforcement learning, feel free to reach out.
+      </p>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 pt-4">
+        <a href="mailto:kamil.benmadi@sigma-clermont.fr" class="academic-btn primary px-5 py-2.5 text-xs">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          <span>kamil.benmadi@sigma-clermont.fr</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="academic-header bg-[#0b101c] py-6 px-4 text-center text-xs font-mono text-slate-500 mt-16">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <div>© 2026 Kamil Benmadi : Academic CV & Research Portfolio</div>
+      <div class="flex items-center gap-4 text-slate-400">
+        <a href="index.html" class="hover:text-sky-400 transition-colors">Switch to Version 1 (R&D Studio)</a>
+        <span>•</span>
+        <a href="#about" class="hover:text-sky-400 transition-colors">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================
+       BIBTEX CITATION MODAL
+       ========================================== -->
+  <div id="bibtex-modal" class="bibtex-modal-backdrop">
+    <div class="bibtex-box p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-700/60 pb-3">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 8h10M7 12h4m1 8l-4-4H5a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v8a2 2 0 01-2 2h-3l-4 4z"/></svg>
+          <span class="font-mono text-xs font-bold text-white uppercase tracking-wider">BibTeX Citation Entry</span>
+        </div>
+        <button type="button" id="bibtex-close" class="text-slate-400 hover:text-white text-lg font-bold" aria-label="Close modal">✕</button>
+      </div>
+
+      <pre id="bibtex-code" class="p-4 rounded-lg bg-black/80 border border-slate-800 text-[11px] font-mono text-sky-300 overflow-x-auto whitespace-pre leading-relaxed"></pre>
+
+      <div class="flex items-center justify-between pt-2">
+        <span class="text-[11px] font-mono text-slate-400">Ready for LaTeX, Zotero, Mendeley</span>
+        <button type="button" id="bibtex-copy-btn" class="academic-btn primary px-4 py-2">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+          <span id="copy-btn-text">Copy Citation</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       VIDEO LIGHTBOX MODAL (STRICT CLICK-DEFERRED LOADING)
+       ========================================== -->
+  <div id="video-modal" class="video-modal-backdrop">
+    <div class="pub-card rounded-2xl w-[94%] max-w-3xl overflow-hidden shadow-2xl border border-sky-500/30">
+      <div class="px-5 py-3.5 bg-slate-900/90 border-b border-slate-800 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+          <span id="video-modal-title" class="font-mono text-xs font-bold text-white">Research Video Player</span>
+        </div>
+        <button type="button" id="video-close-btn" class="text-slate-400 hover:text-white text-lg font-bold" aria-label="Close video">✕</button>
+      </div>
+
+      <div class="relative aspect-video bg-black flex items-center justify-center">
+        <img id="academic-image-display" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" loading="lazy" decoding="async" alt="Research Figure" class="hidden w-full h-full object-contain">
+        <!-- Strictly NO preload; loaded on click only -->
+        <video id="academic-video-player" controls playsinline preload="none" class="w-full h-full object-contain">
+          Your browser does not support HTML5 video.
+        </video>
+      </div>
+
+      <div class="px-5 py-2 bg-slate-950 border-t border-slate-800 flex items-center justify-between text-[11px] font-mono text-slate-400">
+        <span>Dual WebM & MP4 Web-Optimized Stream (< 1 MB)</span>
+        <span class="text-sky-400">Press Esc to close</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       TOAST FEEDBACK
+       ========================================== -->
+  <div id="toast" class="toast-pill fixed bottom-6 right-6 z-50 flex items-center gap-2 px-4 py-2.5 rounded-xl bg-sky-950 border border-sky-500/50 text-sky-200 font-mono text-xs shadow-2xl pointer-events-none">
+    <svg class="w-4 h-4 text-sky-400 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+    <span id="toast-text">BibTeX copied to clipboard!</span>
+  </div>
+
+  <!-- ==========================================
+       ACADEMIC SCRIPTS
+       ========================================== -->
+  <script>
+    // 1. BIBTEX CITATIONS DATABASE
+    const BIBTEX_DB = {
+      kairos2026: `@techreport{benmadi2026kairos,
+  author      = {Benmadi, Kamil and CiTIUS Robotics Research Team},
+  title       = {Deterministic CANopen CiA 402 Real-Time Control & Multi-LiDAR Perception for Heavy Omnidirectional Mobile Loco-Manipulation},
+  institution = {Centro Singular de Investigaci{\\'o}n en Tecnolox{\\'i}as Intelixentes (CiTIUS), Universidade de Santiago de Compostela},
+  year        = {2026},
+  note        = {Interreg Sudoe ROBOTA-SUDOE Research Dissemination},
+  keywords    = {ROS 2 Jazzy, CANopen, CiA 402, SocketCAN, Nav2, LiDAR Fusion}
+}`,
+      drl2026: `@article{benmadi2026drl,
+  author    = {Benmadi, Kamil and CiTIUS Robotics Research Team},
+  title     = {Curriculum Deep Reinforcement Learning for Adaptive Dexterous Grasping with High-Frequency 3D Tactile Feedback},
+  journal   = {Advanced Robotics & Embodied AI Working Paper Series},
+  year      = {2026},
+  note      = {Validated on 20-DoF Tesollo Anthropomorphic Hand and Xela uSkin Arrays},
+  keywords  = {Deep Reinforcement Learning, PPO, 3D Tactile Telemetry, Curriculum Learning, Gazebo Harmonic}
+}`,
+      remain2025: `@techreport{benmadi2025remain,
+  author      = {Benmadi, Kamil},
+  title       = {Multi-Stage Deep Vision and Collision-Free Motion Planning for Automated Robotic Surface Inspection},
+  institution = {European SUDOE Industry 4.0 Programme},
+  year        = {2025},
+  note        = {UR3e Arm + MoveIt 2 OMPL + U-Net Segmentation + ResNet18},
+  keywords    = {MoveIt 2, U-Net, Defect Inspection, Computer Vision, Kinematics}
+}`
+    };
+
+    // 2. BIBTEX MODAL CONTROLLER
+    const bibtexModal = document.getElementById('bibtex-modal');
+    const bibtexCode = document.getElementById('bibtex-code');
+    const bibtexClose = document.getElementById('bibtex-close');
+    const bibtexCopyBtn = document.getElementById('bibtex-copy-btn');
+    const copyBtnText = document.getElementById('copy-btn-text');
+
+    document.querySelectorAll('.bibtex-trigger').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-bibtex');
+        if (BIBTEX_DB[key]) {
+          bibtexCode.textContent = BIBTEX_DB[key];
+          bibtexModal.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+      });
+    });
+
+    function closeBibtex() {
+      bibtexModal.classList.remove('open');
+      document.body.style.overflow = '';
+      if (copyBtnText) copyBtnText.textContent = "Copy Citation";
+    }
+
+    if (bibtexClose) bibtexClose.addEventListener('click', closeBibtex);
+    if (bibtexModal) {
+      bibtexModal.addEventListener('click', (e) => {
+        if (e.target === bibtexModal) closeBibtex();
+      });
+    }
+
+    // Copy BibTeX
+    if (bibtexCopyBtn) {
+      bibtexCopyBtn.addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(bibtexCode.textContent);
+          copyBtnText.textContent = "Copied ✓";
+          showToast("BibTeX citation copied to clipboard!");
+          setTimeout(() => {
+            copyBtnText.textContent = "Copy Citation";
+          }, 2000);
+        } catch (err) {
+          copyBtnText.textContent = "Press Ctrl+C";
+        }
+      });
+    }
+
+    // 3. MEDIA (VIDEO & IMAGE) MODAL (STRICT DEFERRED ON-CLICK LOADING)
+    const videoModal = document.getElementById('video-modal');
+    const academicVideoPlayer = document.getElementById('academic-video-player');
+    const academicImageDisplay = document.getElementById('academic-image-display');
+    const videoModalTitle = document.getElementById('video-modal-title');
+    const videoCloseBtn = document.getElementById('video-close-btn');
+
+    function openVideo(webm, mp4, title) {
+      if (!academicVideoPlayer) return;
+      if (academicImageDisplay) academicImageDisplay.classList.add('hidden');
+      academicVideoPlayer.classList.remove('hidden');
+      if (videoModalTitle) videoModalTitle.textContent = title || "Research Demonstration Video";
+
+      // Purge prior buffer
+      academicVideoPlayer.pause();
+      academicVideoPlayer.removeAttribute('src');
+      academicVideoPlayer.innerHTML = '';
+
+      if (webm) {
+        const sWebm = document.createElement('source');
+        sWebm.src = webm;
+        sWebm.type = 'video/webm';
+        academicVideoPlayer.appendChild(sWebm);
+      }
+      if (mp4) {
+        const sMp4 = document.createElement('source');
+        sMp4.src = mp4;
+        sMp4.type = 'video/mp4';
+        academicVideoPlayer.appendChild(sMp4);
+      }
+
+      // Explicit load on user click
+      academicVideoPlayer.load();
+      videoModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+
+      const p = academicVideoPlayer.play();
+      if (p !== undefined) p.catch(() => {});
+    }
+
+    function openImage(imgSrc, title) {
+      if (!videoModal || !academicImageDisplay) return;
+      if (academicVideoPlayer) {
+        academicVideoPlayer.pause();
+        academicVideoPlayer.removeAttribute('src');
+        academicVideoPlayer.innerHTML = '';
+        academicVideoPlayer.classList.add('hidden');
+      }
+      academicImageDisplay.loading = 'eager';
+      academicImageDisplay.src = imgSrc;
+      academicImageDisplay.alt = title || "Research Figure";
+      academicImageDisplay.classList.remove('hidden');
+      if (videoModalTitle) videoModalTitle.textContent = title || "Research Figure";
+
+      videoModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeVideo() {
+      if (academicVideoPlayer) {
+        academicVideoPlayer.pause();
+        academicVideoPlayer.removeAttribute('src');
+        academicVideoPlayer.innerHTML = '';
+        academicVideoPlayer.load(); // releases memory & stops network buffering
+        academicVideoPlayer.classList.remove('hidden');
+      }
+      if (academicImageDisplay) {
+        academicImageDisplay.classList.add('hidden');
+      }
+      if (videoModal) videoModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    document.querySelectorAll('.video-trigger').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const webm = btn.getAttribute('data-video-webm');
+        const mp4 = btn.getAttribute('data-video-mp4');
+        const title = btn.getAttribute('data-title');
+        openVideo(webm, mp4, title);
+      });
+    });
+
+    document.querySelectorAll('.image-trigger').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const imgSrc = btn.getAttribute('data-img-src');
+        const title = btn.getAttribute('data-title');
+        if (imgSrc) openImage(imgSrc, title);
+      });
+    });
+
+    if (videoCloseBtn) videoCloseBtn.addEventListener('click', closeVideo);
+    if (videoModal) {
+      videoModal.addEventListener('click', (e) => {
+        if (e.target === videoModal) closeVideo();
+      });
+    }
+
+    // 4. TOAST FEEDBACK
+    const toast = document.getElementById('toast');
+    const toastText = document.getElementById('toast-text');
+    let toastTimeout = null;
+
+    function showToast(msg) {
+      if (!toast || !toastText) return;
+      toastText.textContent = msg;
+      toast.classList.add('show');
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.remove('show');
+      }, 3000);
+    }
+
+    // 5. LIGHT / DARK THEME TOGGLE
+    const themeToggleBtn = document.getElementById('theme-toggle');
+    const themeToggleIcon = document.getElementById('theme-toggle-icon');
+
+    if (themeToggleBtn) {
+      themeToggleBtn.addEventListener('click', () => {
+        const html = document.documentElement;
+        if (html.classList.contains('dark')) {
+          html.classList.remove('dark');
+          html.classList.add('light');
+          themeToggleIcon.textContent = "🌙 Dark";
+        } else {
+          html.classList.remove('light');
+          html.classList.add('dark');
+          themeToggleIcon.textContent = "☀️ Light";
+        }
+      });
+    }
+
+    // 6. ESCAPE KEY CONTROLLER
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (bibtexModal && bibtexModal.classList.contains('open')) closeBibtex();
+        if (videoModal && videoModal.classList.contains('open')) closeVideo();
+      }
+    });
+  </script>
+</body>
+</html>
